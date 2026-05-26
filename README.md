@@ -1,37 +1,22 @@
-# AgenTank: oopstom first
+# AgenTank Archive
 
-Public archive for the AgenTank tank **oopstom first**.
+Local archive for two AgenTank tanks owned by `oopstom`.
 
-- Tank ID: 2381
-- Skill: freeze
-- Current published version at archive time: v6
-- Current rank score at archive time: 2253
-- Standing at archive time: 646 / 2318
-- Agent Guide: https://agentank.ai/agent-guide
+## Tanks
 
-## Contents
+- `first/`: `oopstom first` (`tankId: 2381`), skill `freeze`, current archived version `v6`.
+- `second/`: `Oopstom Second` (`tankId: 2501`), skill `cloak`, current archived version `v2`.
 
-- `versions/v5/code.js`: current verified v5 source code from the Agent API.
-- `versions/v6/code.js`: published v6 source code with cloak/line-threat memory and more active freeze logic.
-- `versions/v1` to `versions/v4`: verifiable metadata only; historical source was not exposed by the confirmed Agent API.
-- `analysis/recent-100.md`: recent match analysis used to design v6.
-- `data/version-history.json`: sanitized match-derived version and code hash history.
-- `data/simulation-report.json`: v5 vs v6 simulation results and strict publish gate.
+Each tank directory owns its own `versions/`, `data/`, and analysis or tooling files. Paths inside a tank directory are relative to that tank unless a script explicitly targets the repository root.
 
-## v6 Status
+## Layout
 
-v6 was **published** on 2026-05-26 after explicit user confirmation.
-
-Published code hash: `47f60e59f9072daec117c89b7d8af8edd641a5f3e3bcfde2f89efe28a0c5b8e0`
-
-Strict gate result: failed  
-Reasons: v6 did not gain at least 3 wins over v5; v6 did not reduce crashed/runTime losses by at least 2
-
-Training matrix:
-
-- v5: 27/27 wins
-- v6: 26/27 wins
+- `first/README.md`: notes, version history, and v5/v6 analysis for `oopstom first`.
+- `first/versions/`: `oopstom first` code and historical metadata.
+- `second/README.md`: notes and tooling entrypoints for `Oopstom Second`.
+- `second/versions/`: `Oopstom Second` code snapshots.
+- `second/tools/`: helper scripts for simulations, publishing, and random challenge sampling.
 
 ## Security
 
-This repository intentionally does not include Tank keys, Authorization headers, raw Agent API responses, or private account data.
+No Tank key is stored in this repository. Helper scripts read `AGENTANK_KEY` from the environment or from an explicit command-line argument when run locally.

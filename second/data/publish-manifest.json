@@ -1,0 +1,10 @@
+{
+  "tankId": 2501,
+  "tankName": "Oopstom Second",
+  "candidateVersion": "v2",
+  "submittedBy": "Codex",
+  "branches": ["main", "raid", "multiplayer"],
+  "notes": "Cloak-aware v2: improved bullet and lane threat handling, safer star pathing, dirt clearing, visible enemy pressure, and shared main/raid/multiplayer baseline.",
+  "requiresUserConfirmationBeforePublish": true,
+  "codePath": "versions/v2/code.js"
+}

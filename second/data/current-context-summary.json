@@ -1,0 +1,56 @@
+{
+  "tank": {
+    "id": 2501,
+    "name": "Oopstom Second",
+    "skillType": "cloak",
+    "codeVersion": 2,
+    "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf",
+    "submittedBy": "Codex",
+    "rankScore": 152,
+    "rankTier": "bronze",
+    "rankDivision": 2,
+    "rankPoints": 52,
+    "standingRank": 50,
+    "standingTotalPublic": 2316,
+    "verifiedAt": "2026-05-26T14:34:40Z"
+  },
+  "branches": [
+    {
+      "branch": "main",
+      "version": 2,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf"
+    },
+    {
+      "branch": "raid",
+      "version": 1,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf"
+    },
+    {
+      "branch": "multiplayer",
+      "version": 1,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf"
+    }
+  ],
+  "baseline": {
+    "trainingSmoke": {
+      "total": 9,
+      "wins": 8,
+      "losses": 1,
+      "loss": {
+        "opponentId": "azure-hunter",
+        "mapId": "public-map-16",
+        "reason": "crashed"
+      }
+    },
+    "recentRealMatches": {
+      "observedWeaknesses": [
+        "never used cloak in wins or losses",
+        "lost to straight-line pressure from T34_TRAIN_2",
+        "kept chasing stars through exposed lanes"
+      ]
+    }
+  }
+}

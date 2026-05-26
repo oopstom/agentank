@@ -1,0 +1,47 @@
+{
+  "publishedAt": "2026-05-26T14:34:40.921376Z",
+  "tank": {
+    "id": 2501,
+    "name": "Oopstom Second",
+    "codeVersion": 2,
+    "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf",
+    "submittedBy": "Codex"
+  },
+  "branches": [
+    {
+      "branch": "main",
+      "version": 2,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf",
+      "updatedAt": "2026-05-26T14:34:37.184411Z"
+    },
+    {
+      "branch": "raid",
+      "version": 1,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf",
+      "updatedAt": "2026-05-26T14:34:38.208406Z"
+    },
+    {
+      "branch": "multiplayer",
+      "version": 1,
+      "hasCode": true,
+      "codeHash": "c4eff37e7fa68461ab3157495f1f2ba53116a69acef324ac8de7e8f6f2e11dcf",
+      "updatedAt": "2026-05-26T14:34:40.921376Z"
+    }
+  ],
+  "prePublishSimulation": {
+    "reportPath": "data/simulation-report-v2.json",
+    "v1": {
+      "total": 27,
+      "wins": 19,
+      "losses": 8
+    },
+    "v2": {
+      "total": 27,
+      "wins": 27,
+      "losses": 0,
+      "cloakUses": 24
+    }
+  }
+}

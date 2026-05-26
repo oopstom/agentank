@@ -59,7 +59,7 @@ Standing: 614 / 2311
 
 - Most recent losses are still crash-driven, with repeated exposure to high-rank opponents and cloak/line-pressure patterns.
 - v6 candidate adds hidden enemy memory, more active freeze use, urgent escape preference, and fallback pressure positioning.
-- Simulation gate did not pass, so v6 is archived as a candidate and was not published.
+- Simulation gate did not pass, but v6 was published later after explicit user confirmation; this report remains the pre-publish basis.
 
 ## Recent Match Sample
 
