@@ -1,0 +1,489 @@
+{
+  "generatedAt": "2026-05-26T14:07:20.133Z",
+  "source": "AgenTank Agent API matches endpoint",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "skill": "freeze",
+    "currentCodeVersion": 5,
+    "currentCodeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+    "rankScore": 2293,
+    "rankTier": "champion",
+    "standingRank": 614,
+    "standingTotalPublic": 2311
+  },
+  "totalMatchesFetched": 875,
+  "versions": {
+    "3": {
+      "version": 3,
+      "sourceCodeAvailable": false,
+      "codeHashes": [
+        {
+          "hash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "count": 113
+        }
+      ],
+      "submittedBy": [
+        {
+          "name": "Codex",
+          "count": 113
+        }
+      ],
+      "firstSeenAt": "2026-05-26T06:43:38.125558Z",
+      "latestSeenAt": "2026-05-26T07:00:18.7067Z",
+      "matches": 113,
+      "wins": 47,
+      "losses": 66,
+      "draws": 0,
+      "resultReasons": {
+        "crashed": 89,
+        "star": 19,
+        "runTime": 5
+      },
+      "examples": [
+        {
+          "id": 1728557,
+          "urlId": "mat_LkOMNtPznYu4S39K0",
+          "createdAt": "2026-05-26T07:00:18.7067Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 883,
+          "opponentName": "暴龙三号",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -18
+        },
+        {
+          "id": 1728458,
+          "urlId": "mat_6RT6TqMOqy4G1CdWi",
+          "createdAt": "2026-05-26T06:59:39.716058Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -13
+        },
+        {
+          "id": 1728435,
+          "urlId": "mat_9QILupuytThLkQzUv",
+          "createdAt": "2026-05-26T06:59:31.492325Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -15
+        },
+        {
+          "id": 1728193,
+          "urlId": "mat_EEEI0xjyPIIC9ZMW4",
+          "createdAt": "2026-05-26T06:58:27.16049Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 2154,
+          "opponentName": "小虾吃大虾",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -6
+        },
+        {
+          "id": 1727743,
+          "urlId": "mat_CMRkqWM5Ffg15K54t",
+          "createdAt": "2026-05-26T06:56:15.09748Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -16
+        },
+        {
+          "id": 1727654,
+          "urlId": "mat_HWo5D22DOBWHdkxb4",
+          "createdAt": "2026-05-26T06:55:36.7273Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -19
+        },
+        {
+          "id": 1727248,
+          "urlId": "mat_HmpqEJeoL1K5velDn",
+          "createdAt": "2026-05-26T06:52:55.221918Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2183,
+          "opponentName": "535",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 25
+        },
+        {
+          "id": 1727241,
+          "urlId": "mat_IlwOpastfMCDSyJjY",
+          "createdAt": "2026-05-26T06:52:52.933398Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 1519,
+          "opponentName": "战狼一号",
+          "codeVersion": 3,
+          "codeHash": "c5831d10331229f54686edbbea037fa4f60e136a95b86e1695da93095a8f33ef",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -24
+        }
+      ]
+    },
+    "4": {
+      "version": 4,
+      "sourceCodeAvailable": false,
+      "codeHashes": [
+        {
+          "hash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "count": 683
+        }
+      ],
+      "submittedBy": [
+        {
+          "name": "Codex",
+          "count": 683
+        }
+      ],
+      "firstSeenAt": "2026-05-26T05:02:59.22788Z",
+      "latestSeenAt": "2026-05-26T07:37:14.727655Z",
+      "matches": 683,
+      "wins": 408,
+      "losses": 275,
+      "draws": 0,
+      "resultReasons": {
+        "crashed": 531,
+        "star": 120,
+        "runTime": 32
+      },
+      "examples": [
+        {
+          "id": 1734528,
+          "urlId": "mat_ANmHF7B9Tjq4qNhnx",
+          "createdAt": "2026-05-26T07:37:14.727655Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 1631,
+          "opponentName": "AngelLost",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -17
+        },
+        {
+          "id": 1734403,
+          "urlId": "mat_6hRybQmc1dSGdRuvG",
+          "createdAt": "2026-05-26T07:36:12.028165Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -14
+        },
+        {
+          "id": 1734380,
+          "urlId": "mat_1yMJWl0wk6c017ogk",
+          "createdAt": "2026-05-26T07:36:00.486974Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 1631,
+          "opponentName": "AngelLost",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -20
+        },
+        {
+          "id": 1734012,
+          "urlId": "mat_1uLFBahb7PLAFzMqa",
+          "createdAt": "2026-05-26T07:33:27.718892Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 1631,
+          "opponentName": "AngelLost",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 21
+        },
+        {
+          "id": 1733222,
+          "urlId": "mat_GM17nLua8fc4knpsN",
+          "createdAt": "2026-05-26T07:28:43.325435Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -24
+        },
+        {
+          "id": 1733133,
+          "urlId": "mat_CoSHKiySEfu1ug8te",
+          "createdAt": "2026-05-26T07:28:16.161815Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 18
+        },
+        {
+          "id": 1732599,
+          "urlId": "mat_4iOTnjyD2Fd2QVUin",
+          "createdAt": "2026-05-26T07:24:43.187484Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 750,
+          "opponentName": "尤诺的狗",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -26
+        },
+        {
+          "id": 1732587,
+          "urlId": "mat_3WnWBKj65Hb4qy2vi",
+          "createdAt": "2026-05-26T07:24:37.949145Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 883,
+          "opponentName": "暴龙三号",
+          "codeVersion": 4,
+          "codeHash": "f6c4f7af0992d446fb8803507848a7f8cc7159bf9c8ae8622815c687153d7095",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 18
+        }
+      ]
+    },
+    "5": {
+      "version": 5,
+      "sourceCodeAvailable": true,
+      "codeHashes": [
+        {
+          "hash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "count": 79
+        }
+      ],
+      "submittedBy": [
+        {
+          "name": "Codex",
+          "count": 79
+        }
+      ],
+      "firstSeenAt": "2026-05-26T07:44:11.075723Z",
+      "latestSeenAt": "2026-05-26T13:51:33.898835Z",
+      "matches": 79,
+      "wins": 28,
+      "losses": 51,
+      "draws": 0,
+      "resultReasons": {
+        "crashed": 63,
+        "runTime": 5,
+        "star": 11
+      },
+      "examples": [
+        {
+          "id": 1791229,
+          "urlId": "mat_Ff8eKL52n1hETRiqC",
+          "createdAt": "2026-05-26T13:51:33.898835Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 2154,
+          "opponentName": "小虾吃大虾",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 18
+        },
+        {
+          "id": 1791209,
+          "urlId": "mat_6FFlhVo3AsRA5GhmM",
+          "createdAt": "2026-05-26T13:51:25.839801Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2075,
+          "opponentName": ">>>> 你到底行不行",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 29
+        },
+        {
+          "id": 1791160,
+          "urlId": "mat_5qmtDadhHvz7eZiHi",
+          "createdAt": "2026-05-26T13:51:05.663803Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 2154,
+          "opponentName": "小虾吃大虾",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "crashed",
+          "rankDelta": 18
+        },
+        {
+          "id": 1790861,
+          "urlId": "mat_0k5sAw34GGw0YekYT",
+          "createdAt": "2026-05-26T13:48:41.532305Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 720,
+          "opponentName": "King #720",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "runTime",
+          "rankDelta": -30
+        },
+        {
+          "id": 1790352,
+          "urlId": "mat_EFapt04NLKR4l2kUt",
+          "createdAt": "2026-05-26T13:44:28.420866Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 455,
+          "opponentName": "劫炎之墮星",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": true,
+          "resultReason": "star",
+          "rankDelta": 22
+        },
+        {
+          "id": 1790153,
+          "urlId": "mat_La0Ueh5Ay1Y9tBbGH",
+          "createdAt": "2026-05-26T13:42:43.944378Z",
+          "role": "defender",
+          "mapId": "random",
+          "source": "agent",
+          "opponentId": 2183,
+          "opponentName": "535",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "star",
+          "rankDelta": -10
+        },
+        {
+          "id": 1789815,
+          "urlId": "mat_3cxViQz9CiNFtttSt",
+          "createdAt": "2026-05-26T13:39:38.516876Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 703,
+          "opponentName": "LuTankv2",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "runTime",
+          "rankDelta": -25
+        },
+        {
+          "id": 1789710,
+          "urlId": "mat_JA6s9DlumqzDnshv3",
+          "createdAt": "2026-05-26T13:38:45.964999Z",
+          "role": "challenger",
+          "mapId": "random",
+          "source": "manual",
+          "opponentId": 2154,
+          "opponentName": "小虾吃大虾",
+          "codeVersion": 5,
+          "codeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
+          "submittedBy": "Codex",
+          "won": false,
+          "resultReason": "crashed",
+          "rankDelta": -5
+        }
+      ]
+    }
+  }
+}
