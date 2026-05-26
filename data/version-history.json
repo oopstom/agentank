@@ -5,12 +5,12 @@
     "id": 2381,
     "name": "oopstom first",
     "skill": "freeze",
-    "currentCodeVersion": 5,
-    "currentCodeHash": "e7910292d19ce3b62513c8ba5aab9ec61baacfc9a09dcb5905a7f721296d1bfa",
-    "rankScore": 2293,
+    "currentCodeVersion": 6,
+    "currentCodeHash": "47f60e59f9072daec117c89b7d8af8edd641a5f3e3bcfde2f89efe28a0c5b8e0",
+    "rankScore": 2253,
     "rankTier": "champion",
-    "standingRank": 614,
-    "standingTotalPublic": 2311
+    "standingRank": 646,
+    "standingTotalPublic": 2318
   },
   "totalMatchesFetched": 875,
   "versions": {
@@ -484,6 +484,33 @@
           "rankDelta": -5
         }
       ]
+    },
+    "6": {
+      "version": 6,
+      "sourceCodeAvailable": true,
+      "sourcePath": "versions/v6/code.js",
+      "codeHashes": [
+        {
+          "hash": "47f60e59f9072daec117c89b7d8af8edd641a5f3e3bcfde2f89efe28a0c5b8e0",
+          "count": 0
+        }
+      ],
+      "submittedBy": [
+        {
+          "name": "Codex",
+          "count": 1
+        }
+      ],
+      "firstSeenAt": "2026-05-26T14:52:44.22773Z",
+      "latestSeenAt": "2026-05-26T14:52:44.22773Z",
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "resultReasons": {},
+      "examples": [],
+      "note": "Published after the match-history archive was generated; no settled v6 matches were present in the fetched match history at update time."
     }
-  }
+  },
+  "updatedAfterPublishAt": "2026-05-26T14:53:45.733Z"
 }

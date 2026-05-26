@@ -13,6 +13,14 @@
       "v6 did not reduce crashed/runTime losses by at least 2"
     ]
   },
+  "published": {
+    "publishedAt": "2026-05-26T14:52:44.227730Z",
+    "publishedBy": "Codex",
+    "reason": "Published after explicit user confirmation despite strict simulation gate failure.",
+    "version": 6,
+    "codeHash": "47f60e59f9072daec117c89b7d8af8edd641a5f3e3bcfde2f89efe28a0c5b8e0",
+    "verified": true
+  },
   "summary": {
     "v5": {
       "total": 27,

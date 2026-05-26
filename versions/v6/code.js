@@ -109,6 +109,11 @@ function onIdle(me, enemy, game) {
       me.freeze();
       return;
     }
+
+    if (canFreeze(me) && shouldUseReadyFreeze(myPos, myDir, enemyTank, enemy, game, map, readyShot, hasShotLine, shotDir, frame)) {
+      me.freeze();
+      return;
+    }
   }
 
   var target = game.star || null;
@@ -254,6 +259,30 @@ function shouldFreezeVisible(myPos, myDir, enemyTank, enemy, map, readyShot, has
   if (recentlyPowered && isAligned(myPos, enemyTank.position) && clearLine(enemyTank.position, myPos, map) && dist <= 12) return true;
   if (readyShot && hasShotLine && shotDir !== myDir && dist <= 5) return true;
   return false;
+}
+
+function shouldUseReadyFreeze(myPos, myDir, enemyTank, enemy, game, map, readyShot, hasShotLine, shotDir, frame) {
+  if (!enemyTank || !enemyTank.position || isEnemyFrozen(enemy)) return false;
+
+  var target = game.star || null;
+  if (canTakeImmediateSafeStar(myPos, myDir, target, map, enemyTank, enemy.bullet, frame, enemy)) return false;
+
+  var enemyPos = enemyTank.position;
+  var dist = manhattan(myPos, enemyPos);
+
+  if (dist <= 10) return true;
+  if (hasShotLine && readyShot && shotDir !== myDir && dist <= 12) return true;
+  if (isAligned(myPos, enemyPos) && clearLine(enemyPos, myPos, map) && dist <= 12) return true;
+  if (target && manhattan(enemyPos, target) < manhattan(myPos, target) && dist <= 14) return true;
+  if (frame - Brain.lastEnemyCloakFrame <= 8 && dist <= 12) return true;
+  return false;
+}
+
+function canTakeImmediateSafeStar(myPos, myDir, target, map, enemyTank, bullet, frame, enemy) {
+  if (!target) return false;
+  var forward = add(myPos, delta(myDir));
+  if (!samePos(forward, target) || !isOpen(forward, map)) return false;
+  return !moveDanger(forward, map, enemyTank, bullet, frame, enemy);
 }
 
 function executeEscape(me, currentDir, myPos, threat, map, enemyTank, enemyBullet, frame) {
