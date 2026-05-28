@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T05:43:18.681Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 11,
+    "codeHash": "01ca8dc6f90deefb2a407abf38ee9137af523ea38d0835f178aa1f1d01fb848c",
+    "submittedBy": "Codex",
+    "rankScore": 1570,
+    "rankTier": "master",
+    "rankDivision": 3,
+    "rankPoints": 70,
+    "wins": 519,
+    "losses": 464,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T05:43:18.166542Z"
+  },
+  "version": {
+    "id": 53671,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 11,
+    "codeHash": "01ca8dc6f90deefb2a407abf38ee9137af523ea38d0835f178aa1f1d01fb848c",
+    "notes": "v12: delay star-race freeze unless close contest, preserving freeze for lethal line",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T05:43:18.166542Z",
+    "codeLength": 14590
+  }
+}

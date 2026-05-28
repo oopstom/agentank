@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T07:00:05.031Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 16,
+    "codeHash": "cb56757510ab9bfd99f94e33b97c4d72c0ea1585095d28c985774642cd4c81e0",
+    "submittedBy": "Codex",
+    "rankScore": 1406,
+    "rankTier": "diamond",
+    "rankDivision": 1,
+    "rankPoints": 6,
+    "wins": 553,
+    "losses": 514,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T07:00:04.672665Z"
+  },
+  "version": {
+    "id": 53917,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 16,
+    "codeHash": "cb56757510ab9bfd99f94e33b97c4d72c0ea1585095d28c985774642cd4c81e0",
+    "notes": "rollback to v8 after v19 second random probe stopped at 3-7, -69",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T07:00:04.672665Z",
+    "codeLength": 14522
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T07:08:48.280Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 17,
+    "codeHash": "51a1d1d1974aa61a6e3e47db53d1b9ab8849479cacf840db80f1d37842498ac6",
+    "submittedBy": "Codex",
+    "rankScore": 1406,
+    "rankTier": "diamond",
+    "rankDivision": 1,
+    "rankPoints": 6,
+    "wins": 553,
+    "losses": 514,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T07:08:48.032444Z"
+  },
+  "version": {
+    "id": 53941,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 17,
+    "codeHash": "51a1d1d1974aa61a6e3e47db53d1b9ab8849479cacf840db80f1d37842498ac6",
+    "notes": "v20: prioritize star movement over distant opportunistic shots",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T07:08:48.032444Z",
+    "codeLength": 14597
+  }
+}

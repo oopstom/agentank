@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-28T04:25:43.850Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 24,
+    "codeHash": "2f1cedc895d8a51da6cb8211f920f17024359b23cce1cc419349eb0e518a2784",
+    "submittedBy": "Codex",
+    "rankScore": 1916,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 116,
+    "wins": 1152,
+    "losses": 1105,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-28T04:25:43.774319Z"
+  },
+  "version": {
+    "id": 56681,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 24,
+    "codeHash": "2f1cedc895d8a51da6cb8211f920f17024359b23cce1cc419349eb0e518a2784",
+    "notes": "v28 hard line veto, post-freeze disengage, safer turn-shot risk",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-28T04:25:43.774319Z",
+    "codeLength": 41300
+  }
+}

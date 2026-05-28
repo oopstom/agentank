@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-05-27T04:46:59.920Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "skillType": "freeze",
+    "rankScore": 1858,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 58
+  },
+  "skill": {
+    "type": "freeze",
+    "name": "Freeze",
+    "hasSkill": true
+  },
+  "latestCode": {
+    "length": 0
+  },
+  "standing": {
+    "rank": 831,
+    "totalPublic": 2371,
+    "isRanked": true,
+    "visibleOnTop": false
+  },
+  "maps": [
+    {
+      "id": "random",
+      "name": "随机"
+    },
+    {
+      "id": "classic",
+      "name": "经典地图"
+    },
+    {
+      "id": "arena",
+      "name": "训练场"
+    },
+    {
+      "id": "public-map-16",
+      "name": "Zen"
+    },
+    {
+      "id": "public-map-15",
+      "name": "土堆迷阵"
+    },
+    {
+      "id": "public-map-6",
+      "name": "躲猫猫"
+    },
+    {
+      "id": "public-map-1",
+      "name": "smile"
+    }
+  ],
+  "trainingBots": [
+    {
+      "id": "nova-scout",
+      "name": "Nova Scout"
+    },
+    {
+      "id": "azure-hunter",
+      "name": "Azure Hunter"
+    },
+    {
+      "id": "crimson-bastion",
+      "name": "Crimson Bastion"
+    }
+  ],
+  "simulationCooldownSeconds": 2,
+  "codeBranches": [
+    {
+      "codeHash": "47f60e59f9072daec117c89b7d8af8edd641a5f3e3bcfde2f89efe28a0c5b8e0"
+    },
+    {},
+    {}
+  ]
+}

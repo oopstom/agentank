@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T04:53:27.683Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 7,
+    "codeHash": "92429c5b7f856944026cc6bd6670509d176bc5d082016298423a9e1ed4200b06",
+    "submittedBy": "Codex",
+    "rankScore": 1858,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 58,
+    "wins": 503,
+    "losses": 436,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T04:52:59.562346Z"
+  },
+  "version": {
+    "id": 53530,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 7,
+    "codeHash": "92429c5b7f856944026cc6bd6670509d176bc5d082016298423a9e1ed4200b06",
+    "notes": "Codex iteration 1: rollback to stable v5 after live-v6 gate regression",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T04:52:59.562346Z",
+    "codeLength": 13582
+  }
+}

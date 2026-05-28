@@ -1,0 +1,5968 @@
+{
+  "generatedAt": "2026-05-27T06:15:38.030Z",
+  "sourceRows": "first/data/matches-rows-2026-05-27T06-12-41-755Z.json",
+  "count": 24,
+  "tags": {
+    "turn-loop": 2,
+    "lost-star-race": 13,
+    "shot-death": 13,
+    "early-freeze-before-crash": 5,
+    "skill-unused": 4,
+    "unclassified": 2,
+    "star-approach-turning": 4,
+    "late-freeze-no-kill": 3
+  },
+  "byOpponent": {
+    "ChairTank#2434": 5,
+    "CoCoNeedBee#2603": 1,
+    "scp3041#719": 1,
+    "gogogo #914#914": 2,
+    "大胖墩#1077": 1,
+    "刑天战神#752": 1,
+    "Shiori#2417": 1,
+    "Storm Nebula Rift#2385": 2,
+    "run#1343": 1,
+    "USAMI05ZETA#39": 2,
+    "马桶搋子#1569": 1,
+    "Rookie#763": 1,
+    "Carrick3#2660": 1,
+    "CodexDuo#2362": 1,
+    "NOah#2305": 1,
+    "广告位招租#439": 1,
+    "11 #868#868": 1
+  },
+  "analyses": [
+    {
+      "matchUrlId": "mat_29olhnXbV9w7j9Nz4",
+      "createdAt": "2026-05-27T06:12:01.991208Z",
+      "reason": "runTime",
+      "opponentTankId": 2434,
+      "opponentTankName": "ChairTank",
+      "rankDelta": -21,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 61,
+          "turns": 63,
+          "stars": 1,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 436,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "ChairTank",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 38,
+          "turns": 85,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 21,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "turn-loop"
+      ],
+      "notes": [
+        "19 turns / 1 moves in final 20 frames"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 117,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 118,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 119,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 120,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 121,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 122,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 124,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 125,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 126,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 127,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            8,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 10,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 12,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        },
+        {
+          "event": "star_collected",
+          "frame": 18,
+          "tank": "ChairTank"
+        },
+        {
+          "at": [
+            5,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 28
+        },
+        {
+          "event": "star_collected",
+          "frame": 53,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            16,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 63
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 73,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 75,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "9af1ca0a",
+          "direction": "left",
+          "event": "fire",
+          "frame": 77,
+          "tank": "ChairTank"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 108,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 110,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_E4zL59S9nsNA1YEro",
+      "createdAt": "2026-05-27T06:05:21.441942Z",
+      "reason": "crashed",
+      "opponentTankId": 2434,
+      "opponentTankName": "ChairTank",
+      "rankDelta": -21,
+      "frames": 28,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 19,
+          "turns": 7,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 143,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "ChairTank",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 1,
+          "shotsWall": 0,
+          "moves": 13,
+          "turns": 12,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 5,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "shot-death",
+        "early-freeze-before-crash"
+      ],
+      "notes": [
+        "stars 0-1",
+        "shot by ChairTank at frame 27",
+        "early freeze at frame 12"
+      ],
+      "lastActions": [
+        {
+          "frame": 16,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            10
+          ]
+        },
+        {
+          "frame": 17,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            11
+          ]
+        },
+        {
+          "frame": 18,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            12
+          ]
+        },
+        {
+          "frame": 19,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            13
+          ]
+        },
+        {
+          "frame": 20,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 21,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            13
+          ]
+        },
+        {
+          "frame": 22,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            13
+          ]
+        },
+        {
+          "frame": 23,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            13
+          ]
+        },
+        {
+          "frame": 24,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            7,
+            13
+          ]
+        },
+        {
+          "frame": 25,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            13
+          ]
+        },
+        {
+          "frame": 26,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 27,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            5,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 12,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 14,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        },
+        {
+          "event": "star_collected",
+          "frame": 23,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "3f22f4d8",
+          "direction": "down",
+          "event": "fire",
+          "frame": 27,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "3f22f4d8",
+          "direction": "down",
+          "event": "shot_hit",
+          "frame": 27,
+          "tank": "ChairTank"
+        },
+        {
+          "by": "ChairTank",
+          "event": "crashed",
+          "frame": 27,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_0rky11fZQKa7MCCHj",
+      "createdAt": "2026-05-27T05:57:43.832751Z",
+      "reason": "crashed",
+      "opponentTankId": 2603,
+      "opponentTankName": "CoCoNeedBee",
+      "rankDelta": -19,
+      "frames": 47,
+      "stats": {
+        "me": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 17,
+          "turns": 17,
+          "stars": 1,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 172,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "CoCoNeedBee",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 1,
+          "shotsWall": 1,
+          "moves": 18,
+          "turns": 22,
+          "stars": 0,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 56,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "shot-death",
+        "early-freeze-before-crash"
+      ],
+      "notes": [
+        "shot by CoCoNeedBee at frame 46",
+        "early freeze at frame 17"
+      ],
+      "lastActions": [
+        {
+          "frame": 31,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            7
+          ]
+        },
+        {
+          "frame": 32,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            7
+          ]
+        },
+        {
+          "frame": 33,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 34,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 35,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 36,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 37,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 38,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 39,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 40,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 41,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 42,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            5,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 5,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 10,
+          "skill": "stun",
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "at": [
+            11,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 15
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 16,
+          "skill": "stun",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 17,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 19,
+          "skill": "freeze",
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "bullet": "b4b92f77",
+          "direction": "right",
+          "event": "fire",
+          "frame": 27,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "edc50f68",
+          "direction": "down",
+          "event": "fire",
+          "frame": 31,
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 42,
+          "skill": "stun",
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "bullet": "e5f44c11",
+          "direction": "down",
+          "event": "fire",
+          "frame": 46,
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "bullet": "e5f44c11",
+          "direction": "down",
+          "event": "shot_hit",
+          "frame": 46,
+          "tank": "CoCoNeedBee"
+        },
+        {
+          "by": "CoCoNeedBee",
+          "event": "crashed",
+          "frame": 46,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_IesQNtew3DS7R0kgm",
+      "createdAt": "2026-05-27T05:57:33.800615Z",
+      "reason": "crashed",
+      "opponentTankId": 719,
+      "opponentTankName": "scp3041",
+      "rankDelta": -22,
+      "frames": 53,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 32,
+          "turns": 19,
+          "stars": 1,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 45,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "scp3041",
+        "opponent": {
+          "shotsFired": 4,
+          "shotsHit": 1,
+          "shotsWall": 3,
+          "moves": 27,
+          "turns": 24,
+          "stars": 0,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 129,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "shot-death"
+      ],
+      "notes": [
+        "shot by scp3041 at frame 52"
+      ],
+      "lastActions": [
+        {
+          "frame": 41,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 42,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            7
+          ]
+        },
+        {
+          "frame": 43,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            8
+          ]
+        },
+        {
+          "frame": 44,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            9
+          ]
+        },
+        {
+          "frame": 45,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 46,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            3,
+            9
+          ]
+        },
+        {
+          "frame": 47,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 48,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            3,
+            8
+          ]
+        },
+        {
+          "frame": 49,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 50,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            8
+          ]
+        },
+        {
+          "frame": 51,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 52,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            9,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 2,
+          "skill": "boost",
+          "tank": "scp3041"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 8,
+          "skill": "boost",
+          "tank": "scp3041"
+        },
+        {
+          "bullet": "ef96461b",
+          "direction": "up",
+          "event": "fire",
+          "frame": 8,
+          "tank": "scp3041"
+        },
+        {
+          "event": "star_collected",
+          "frame": 13,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 21,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 23,
+          "skill": "freeze",
+          "tank": "scp3041"
+        },
+        {
+          "at": [
+            5,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 23
+        },
+        {
+          "bullet": "b9b0b4d3",
+          "direction": "up",
+          "event": "fire",
+          "frame": 24,
+          "tank": "scp3041"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 38,
+          "skill": "boost",
+          "tank": "scp3041"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 44,
+          "skill": "boost",
+          "tank": "scp3041"
+        },
+        {
+          "bullet": "3e8e571c",
+          "direction": "down",
+          "event": "fire",
+          "frame": 46,
+          "tank": "scp3041"
+        },
+        {
+          "bullet": "ea804d10",
+          "direction": "up",
+          "event": "fire",
+          "frame": 52,
+          "tank": "scp3041"
+        },
+        {
+          "bullet": "ea804d10",
+          "direction": "up",
+          "event": "shot_hit",
+          "frame": 52,
+          "tank": "scp3041"
+        },
+        {
+          "by": "scp3041",
+          "event": "crashed",
+          "frame": 52,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_8liEQTZGS8c84JeV5",
+      "createdAt": "2026-05-27T05:57:24.262064Z",
+      "reason": "star",
+      "opponentTankId": 914,
+      "opponentTankName": "gogogo #914",
+      "rankDelta": -17,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 85,
+          "turns": 35,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 253,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "gogogo #914",
+        "opponent": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 69,
+          "turns": 52,
+          "stars": 4,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 73,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 2-4"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            13
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            12
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            11
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            10
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            9
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            8
+          ]
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            7
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            7
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            7
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            1,
+            5
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 7,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            16,
+            9
+          ],
+          "event": "star_spawned",
+          "frame": 17
+        },
+        {
+          "event": "star_collected",
+          "frame": 27,
+          "tank": "gogogo #914"
+        },
+        {
+          "at": [
+            10,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 37
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 39,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 41,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "event": "star_collected",
+          "frame": 49,
+          "tank": "gogogo #914"
+        },
+        {
+          "at": [
+            17,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 59
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 64,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 66,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "309c1c7b",
+          "direction": "down",
+          "event": "fire",
+          "frame": 70,
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 86,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            15,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 96
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 97,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 99,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 106,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "event": "star_collected",
+          "frame": 107,
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 108,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            15,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 117
+        },
+        {
+          "event": "star_collected",
+          "frame": 127,
+          "tank": "gogogo #914"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_KadnWRWzpygAEPVNJ",
+      "createdAt": "2026-05-27T05:57:11.224026Z",
+      "reason": "crashed",
+      "opponentTankId": 1077,
+      "opponentTankName": "大胖墩",
+      "rankDelta": -12,
+      "frames": 79,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 62,
+          "turns": 14,
+          "stars": 3,
+          "skillUsed": 0,
+          "crashes": 1,
+          "runtimeMs": 176,
+          "diagnosis": "never used its skill"
+        },
+        "opponentName": "大胖墩",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 1,
+          "shotsWall": 1,
+          "moves": 49,
+          "turns": 24,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 94,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "skill-unused",
+        "shot-death"
+      ],
+      "notes": [
+        "shot by 大胖墩 at frame 78"
+      ],
+      "lastActions": [
+        {
+          "frame": 65,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            13
+          ]
+        },
+        {
+          "frame": 66,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            13
+          ]
+        },
+        {
+          "frame": 67,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            13
+          ]
+        },
+        {
+          "frame": 68,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            13
+          ]
+        },
+        {
+          "frame": 69,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 70,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            12
+          ]
+        },
+        {
+          "frame": 71,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            11
+          ]
+        },
+        {
+          "frame": 72,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            10
+          ]
+        },
+        {
+          "frame": 73,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            9
+          ]
+        },
+        {
+          "frame": 74,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            8
+          ]
+        },
+        {
+          "frame": 75,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            7
+          ]
+        },
+        {
+          "frame": 76,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            6
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            2,
+            8
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 8,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            8,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 18
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 18,
+          "skill": "cloak",
+          "tank": "大胖墩"
+        },
+        {
+          "event": "star_collected",
+          "frame": 24,
+          "tank": "大胖墩"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 26,
+          "skill": "cloak",
+          "tank": "大胖墩"
+        },
+        {
+          "bullet": "e4692123",
+          "direction": "left",
+          "event": "fire",
+          "frame": 27,
+          "tank": "大胖墩"
+        },
+        {
+          "at": [
+            4,
+            13
+          ],
+          "event": "star_spawned",
+          "frame": 34
+        },
+        {
+          "event": "star_collected",
+          "frame": 36,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            1,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 46
+        },
+        {
+          "event": "star_collected",
+          "frame": 58,
+          "tank": "大胖墩"
+        },
+        {
+          "at": [
+            8,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 68
+        },
+        {
+          "event": "star_collected",
+          "frame": 70,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 73,
+          "skill": "cloak",
+          "tank": "大胖墩"
+        },
+        {
+          "bullet": "35d2b1bf",
+          "direction": "down",
+          "event": "fire",
+          "frame": 78,
+          "tank": "大胖墩"
+        },
+        {
+          "bullet": "35d2b1bf",
+          "direction": "down",
+          "event": "shot_hit",
+          "frame": 78,
+          "tank": "大胖墩"
+        },
+        {
+          "by": "大胖墩",
+          "event": "crashed",
+          "frame": 78,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_BGYdItYSg2RCIm126",
+      "createdAt": "2026-05-27T05:57:00.365702Z",
+      "reason": "star",
+      "opponentTankId": 914,
+      "opponentTankName": "gogogo #914",
+      "rankDelta": -19,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 92,
+          "turns": 26,
+          "stars": 2,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 258,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "gogogo #914",
+        "opponent": {
+          "shotsFired": 3,
+          "shotsHit": 0,
+          "shotsWall": 3,
+          "moves": 69,
+          "turns": 45,
+          "stars": 3,
+          "skillUsed": 4,
+          "crashes": 0,
+          "runtimeMs": 94,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 2-3"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            13
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            13
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            13
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            13
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            13
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            13
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            13
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            13
+          ]
+        },
+        {
+          "frame": 124,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            12
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            11
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            10
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 16,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 18,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            7,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 20
+        },
+        {
+          "event": "star_collected",
+          "frame": 25,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            3,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 35
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 36,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 38,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 52,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 54,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "0ea386d1",
+          "direction": "left",
+          "event": "fire",
+          "frame": 56,
+          "tank": "gogogo #914"
+        },
+        {
+          "event": "star_collected",
+          "frame": 61,
+          "tank": "gogogo #914"
+        },
+        {
+          "at": [
+            11,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 71
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 73,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 75,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 90,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 92,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 92,
+          "tank": "gogogo #914"
+        },
+        {
+          "bullet": "e216c65d",
+          "direction": "right",
+          "event": "fire",
+          "frame": 93,
+          "tank": "gogogo #914"
+        },
+        {
+          "at": [
+            7,
+            9
+          ],
+          "event": "star_spawned",
+          "frame": 102
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 108,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 110,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        },
+        {
+          "event": "star_collected",
+          "frame": 114,
+          "tank": "gogogo #914"
+        },
+        {
+          "at": [
+            17,
+            8
+          ],
+          "event": "star_spawned",
+          "frame": 124
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 127,
+          "skill": "freeze",
+          "tank": "gogogo #914"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_67OBYcxPLNI2G28RU",
+      "createdAt": "2026-05-27T05:56:51.454104Z",
+      "reason": "crashed",
+      "opponentTankId": 752,
+      "opponentTankName": "刑天战神",
+      "rankDelta": -16,
+      "frames": 38,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 27,
+          "turns": 9,
+          "stars": 2,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 16,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "刑天战神",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 1,
+          "shotsWall": 1,
+          "moves": 18,
+          "turns": 10,
+          "stars": 0,
+          "skillUsed": 0,
+          "crashes": 0,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "shot-death",
+        "early-freeze-before-crash"
+      ],
+      "notes": [
+        "shot by 刑天战神 at frame 37",
+        "early freeze at frame 15"
+      ],
+      "lastActions": [
+        {
+          "frame": 26,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            4
+          ]
+        },
+        {
+          "frame": 27,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            7,
+            4
+          ]
+        },
+        {
+          "frame": 28,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            4
+          ]
+        },
+        {
+          "frame": 29,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            4
+          ]
+        },
+        {
+          "frame": 30,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            4
+          ]
+        },
+        {
+          "frame": 31,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 32,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            5
+          ]
+        },
+        {
+          "frame": 33,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            6
+          ]
+        },
+        {
+          "frame": 34,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 35,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            6
+          ]
+        },
+        {
+          "frame": 36,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 37,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            3,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 4,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            9,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 14
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 15,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 17,
+          "skill": "freeze",
+          "tank": "刑天战神"
+        },
+        {
+          "bullet": "90dae852",
+          "direction": "up",
+          "event": "fire",
+          "frame": 28,
+          "tank": "刑天战神"
+        },
+        {
+          "event": "star_collected",
+          "frame": 29,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "d7ef8e45",
+          "direction": "up",
+          "event": "fire",
+          "frame": 37,
+          "tank": "刑天战神"
+        },
+        {
+          "bullet": "d7ef8e45",
+          "direction": "up",
+          "event": "shot_hit",
+          "frame": 37,
+          "tank": "刑天战神"
+        },
+        {
+          "by": "刑天战神",
+          "event": "crashed",
+          "frame": 37,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_B2z2FluljtfEHZ4AW",
+      "createdAt": "2026-05-27T05:56:36.21136Z",
+      "reason": "star",
+      "opponentTankId": 2417,
+      "opponentTankName": "Shiori",
+      "rankDelta": -22,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 4,
+          "shotsHit": 0,
+          "shotsWall": 4,
+          "moves": 82,
+          "turns": 38,
+          "stars": 1,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 471,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "Shiori",
+        "opponent": {
+          "shotsFired": 9,
+          "shotsHit": 0,
+          "shotsWall": 8,
+          "moves": 62,
+          "turns": 52,
+          "stars": 3,
+          "skillUsed": 4,
+          "crashes": 0,
+          "runtimeMs": 70,
+          "diagnosis": "fired often but landed no hits; most shots crashed into walls"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 1-3"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            7,
+            12
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            7,
+            11
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            11
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            10
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            9
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 124,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            10
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            11
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            12
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "bullet": "33956854",
+          "direction": "left",
+          "event": "fire",
+          "frame": 36,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "14c31fd3",
+          "direction": "right",
+          "event": "fire",
+          "frame": 40,
+          "tank": "Shiori"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 41,
+          "skill": "boost",
+          "tank": "Shiori"
+        },
+        {
+          "at": [
+            4,
+            10
+          ],
+          "event": "star_spawned",
+          "frame": 43
+        },
+        {
+          "bullet": "d8c0593f",
+          "direction": "left",
+          "event": "fire",
+          "frame": 56,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 59,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 61,
+          "skill": "freeze",
+          "tank": "Shiori"
+        },
+        {
+          "bullet": "b901f798",
+          "direction": "right",
+          "event": "fire",
+          "frame": 67,
+          "tank": "Shiori"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 68,
+          "skill": "boost",
+          "tank": "Shiori"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 74,
+          "skill": "boost",
+          "tank": "Shiori"
+        },
+        {
+          "event": "star_collected",
+          "frame": 74,
+          "tank": "Shiori"
+        },
+        {
+          "bullet": "322a0196",
+          "direction": "right",
+          "event": "fire",
+          "frame": 77,
+          "tank": "Shiori"
+        },
+        {
+          "at": [
+            5,
+            8
+          ],
+          "event": "star_spawned",
+          "frame": 84
+        },
+        {
+          "bullet": "fd621df4",
+          "direction": "down",
+          "event": "fire",
+          "frame": 86,
+          "tank": "Shiori"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 94,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 96,
+          "skill": "freeze",
+          "tank": "Shiori"
+        },
+        {
+          "bullet": "8bc5d2d8",
+          "direction": "left",
+          "event": "fire",
+          "frame": 96,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 101,
+          "skill": "boost",
+          "tank": "Shiori"
+        },
+        {
+          "event": "star_collected",
+          "frame": 106,
+          "tank": "Shiori"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 107,
+          "skill": "boost",
+          "tank": "Shiori"
+        },
+        {
+          "bullet": "b7ac97b7",
+          "direction": "down",
+          "event": "fire",
+          "frame": 114,
+          "tank": "Shiori"
+        },
+        {
+          "at": [
+            7,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 116
+        },
+        {
+          "bullet": "923bf270",
+          "direction": "right",
+          "event": "fire",
+          "frame": 117,
+          "tank": "Shiori"
+        },
+        {
+          "bullet": "46dcafb4",
+          "direction": "right",
+          "event": "fire",
+          "frame": 123,
+          "tank": "Shiori"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_4WDkpgSRZyW7NuiZi",
+      "createdAt": "2026-05-27T05:56:26.818934Z",
+      "reason": "runTime",
+      "opponentTankId": 2385,
+      "opponentTankName": "Storm Nebula Rift",
+      "rankDelta": -25,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 5,
+          "shotsHit": 0,
+          "shotsWall": 5,
+          "moves": 75,
+          "turns": 44,
+          "stars": 2,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 445,
+          "diagnosis": "most shots crashed into walls"
+        },
+        "opponentName": "Storm Nebula Rift",
+        "opponent": {
+          "shotsFired": 4,
+          "shotsHit": 0,
+          "shotsWall": 4,
+          "moves": 69,
+          "turns": 48,
+          "stars": 2,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 177,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "unclassified"
+      ],
+      "notes": [],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            12
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            12
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            12
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            12
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            17,
+            12
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            17,
+            13
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            13
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            13
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            12
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            9,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 10,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 12,
+          "skill": "freeze",
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "14f12b32",
+          "direction": "down",
+          "event": "fire",
+          "frame": 13,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "b7c28619",
+          "direction": "right",
+          "event": "fire",
+          "frame": 20,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "event": "star_collected",
+          "frame": 25,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            15,
+            2
+          ],
+          "event": "star_spawned",
+          "frame": 35
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 45,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 47,
+          "skill": "freeze",
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "363572bf",
+          "direction": "left",
+          "event": "fire",
+          "frame": 51,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "event": "star_collected",
+          "frame": 52,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "7178feed",
+          "direction": "left",
+          "event": "fire",
+          "frame": 59,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            6,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 62
+        },
+        {
+          "bullet": "aeb22b3f",
+          "direction": "down",
+          "event": "fire",
+          "frame": 80,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 83,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 85,
+          "skill": "freeze",
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "223c20fb",
+          "direction": "left",
+          "event": "fire",
+          "frame": 85,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "f1f263e8",
+          "direction": "left",
+          "event": "fire",
+          "frame": 93,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "event": "star_collected",
+          "frame": 101,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "6f53bc94",
+          "direction": "down",
+          "event": "fire",
+          "frame": 102,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "ea0d4e96",
+          "direction": "left",
+          "event": "fire",
+          "frame": 105,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            12,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 111
+        },
+        {
+          "event": "star_collected",
+          "frame": 115,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            17,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 125
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_I2fiJmL4CBhIT10Ct",
+      "createdAt": "2026-05-27T05:55:49.192456Z",
+      "reason": "crashed",
+      "opponentTankId": 1343,
+      "opponentTankName": "run",
+      "rankDelta": -24,
+      "frames": 83,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 61,
+          "turns": 19,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 1,
+          "runtimeMs": 182,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "run",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 1,
+          "shotsWall": 0,
+          "moves": 35,
+          "turns": 41,
+          "stars": 2,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 51,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "shot-death"
+      ],
+      "notes": [
+        "shot by run at frame 82"
+      ],
+      "lastActions": [
+        {
+          "frame": 71,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            13
+          ]
+        },
+        {
+          "frame": 72,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            13
+          ]
+        },
+        {
+          "frame": 73,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            13
+          ]
+        },
+        {
+          "frame": 74,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 75,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            12
+          ]
+        },
+        {
+          "frame": 76,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            11
+          ]
+        },
+        {
+          "frame": 77,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            10
+          ]
+        },
+        {
+          "frame": 78,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            9
+          ]
+        },
+        {
+          "frame": 79,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            8
+          ]
+        },
+        {
+          "frame": 80,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            7
+          ]
+        },
+        {
+          "frame": 81,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            6
+          ]
+        },
+        {
+          "frame": 82,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            5,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 5,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            15,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 15
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 16,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 18,
+          "skill": "freeze",
+          "tank": "run"
+        },
+        {
+          "event": "star_collected",
+          "frame": 21,
+          "tank": "run"
+        },
+        {
+          "at": [
+            15,
+            2
+          ],
+          "event": "star_spawned",
+          "frame": 31
+        },
+        {
+          "event": "star_collected",
+          "frame": 39,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            8,
+            8
+          ],
+          "event": "star_spawned",
+          "frame": 49
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 52,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 54,
+          "skill": "freeze",
+          "tank": "run"
+        },
+        {
+          "event": "star_collected",
+          "frame": 63,
+          "tank": "run"
+        },
+        {
+          "at": [
+            9,
+            5
+          ],
+          "event": "star_spawned",
+          "frame": 73
+        },
+        {
+          "bullet": "399ef42f",
+          "direction": "right",
+          "event": "fire",
+          "frame": 81,
+          "tank": "run"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 82,
+          "skill": "poison",
+          "tank": "run"
+        },
+        {
+          "bullet": "399ef42f",
+          "direction": "right",
+          "event": "shot_hit",
+          "frame": 82,
+          "tank": "run"
+        },
+        {
+          "by": "run",
+          "event": "crashed",
+          "frame": 82,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_70AluwI98sQ6n0L6o",
+      "createdAt": "2026-05-27T05:55:29.544305Z",
+      "reason": "crashed",
+      "opponentTankId": 39,
+      "opponentTankName": "USAMI05ZETA",
+      "rankDelta": -17,
+      "frames": 47,
+      "stats": {
+        "me": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 29,
+          "turns": 15,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 187,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "USAMI05ZETA",
+        "opponent": {
+          "shotsFired": 3,
+          "shotsHit": 1,
+          "shotsWall": 2,
+          "moves": 24,
+          "turns": 16,
+          "stars": 1,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 58,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "shot-death",
+        "early-freeze-before-crash",
+        "star-approach-turning"
+      ],
+      "notes": [
+        "stars 0-1",
+        "shot by USAMI05ZETA at frame 46",
+        "early freeze at frame 17",
+        "after star frame 44: 3 turns / 0 moves"
+      ],
+      "lastActions": [
+        {
+          "frame": 35,
+          "event": "fire",
+          "tank": "oopstom first",
+          "direction": "down"
+        },
+        {
+          "frame": 36,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            10
+          ]
+        },
+        {
+          "frame": 37,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            11
+          ]
+        },
+        {
+          "frame": 38,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            12
+          ]
+        },
+        {
+          "frame": 39,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            13
+          ]
+        },
+        {
+          "frame": 40,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 41,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 42,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            12
+          ]
+        },
+        {
+          "frame": 43,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            11
+          ]
+        },
+        {
+          "frame": 44,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 45,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 46,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            4,
+            10
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 17,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 19,
+          "skill": "freeze",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 21,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 29,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "event": "star_collected",
+          "frame": 34,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "bullet": "c26e14a0",
+          "direction": "down",
+          "event": "fire",
+          "frame": 35,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "965e1ba8",
+          "direction": "down",
+          "event": "fire",
+          "frame": 38,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "bullet": "0990e1ee",
+          "direction": "down",
+          "event": "fire",
+          "frame": 39,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "at": [
+            17,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 44
+        },
+        {
+          "bullet": "67d7d0cf",
+          "direction": "down",
+          "event": "fire",
+          "frame": 46,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "bullet": "67d7d0cf",
+          "direction": "down",
+          "event": "shot_hit",
+          "frame": 46,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "by": "USAMI05ZETA",
+          "event": "crashed",
+          "frame": 46,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_9xwztwQoBP4HeECNn",
+      "createdAt": "2026-05-27T05:55:27.337483Z",
+      "reason": "crashed",
+      "opponentTankId": 2434,
+      "opponentTankName": "ChairTank",
+      "rankDelta": -21,
+      "frames": 18,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 10,
+          "turns": 6,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 43,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "ChairTank",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 1,
+          "shotsWall": 0,
+          "moves": 12,
+          "turns": 3,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 2,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "shot-death",
+        "late-freeze-no-kill",
+        "early-freeze-before-crash"
+      ],
+      "notes": [
+        "stars 0-1",
+        "shot by ChairTank at frame 17",
+        "freeze at frame 11, terminal 17",
+        "early freeze at frame 11"
+      ],
+      "lastActions": [
+        {
+          "frame": 6,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            8
+          ]
+        },
+        {
+          "frame": 7,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 8,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            8
+          ]
+        },
+        {
+          "frame": 9,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 10,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            7
+          ]
+        },
+        {
+          "frame": 11,
+          "event": "skill_cast",
+          "tank": "oopstom first",
+          "skill": "freeze"
+        },
+        {
+          "frame": 12,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            6
+          ]
+        },
+        {
+          "frame": 13,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            5
+          ]
+        },
+        {
+          "frame": 14,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            4
+          ]
+        },
+        {
+          "frame": 15,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            3
+          ]
+        },
+        {
+          "frame": 16,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 17,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            13,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 11,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 13,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        },
+        {
+          "event": "star_collected",
+          "frame": 15,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "ef07e52f",
+          "direction": "right",
+          "event": "fire",
+          "frame": 17,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "ef07e52f",
+          "direction": "right",
+          "event": "shot_hit",
+          "frame": 17,
+          "tank": "ChairTank"
+        },
+        {
+          "by": "ChairTank",
+          "event": "crashed",
+          "frame": 17,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_8ze0hb9057i9D9nee",
+      "createdAt": "2026-05-27T05:55:19.407204Z",
+      "reason": "star",
+      "opponentTankId": 1569,
+      "opponentTankName": "马桶搋子",
+      "rankDelta": -15,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 5,
+          "shotsHit": 0,
+          "shotsWall": 5,
+          "moves": 88,
+          "turns": 26,
+          "stars": 1,
+          "skillUsed": 4,
+          "crashes": 0,
+          "runtimeMs": 368,
+          "diagnosis": "most shots crashed into walls"
+        },
+        "opponentName": "马桶搋子",
+        "opponent": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 82,
+          "turns": 35,
+          "stars": 7,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 77,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 1-7"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            17,
+            5
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            5
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            5
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            5
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            5
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            5
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 124,
+          "event": "skill_cast",
+          "tank": "oopstom first",
+          "skill": "freeze"
+        },
+        {
+          "frame": 125,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 126,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            6
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            10,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 35
+        },
+        {
+          "bullet": "fdc8e29e",
+          "direction": "down",
+          "event": "fire",
+          "frame": 37,
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 43,
+          "tank": "马桶搋子"
+        },
+        {
+          "at": [
+            14,
+            10
+          ],
+          "event": "star_spawned",
+          "frame": 53
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 54,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "0e1858ba",
+          "direction": "right",
+          "event": "fire",
+          "frame": 55,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 56,
+          "skill": "freeze",
+          "tank": "马桶搋子"
+        },
+        {
+          "event": "star_collected",
+          "frame": 65,
+          "tank": "马桶搋子"
+        },
+        {
+          "bullet": "c564dc7f",
+          "direction": "down",
+          "event": "fire",
+          "frame": 73,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            11,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 75
+        },
+        {
+          "event": "star_collected",
+          "frame": 77,
+          "tank": "马桶搋子"
+        },
+        {
+          "bullet": "ff4c10a3",
+          "direction": "left",
+          "event": "fire",
+          "frame": 82,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            12,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 87
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 89,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 91,
+          "skill": "freeze",
+          "tank": "马桶搋子"
+        },
+        {
+          "event": "star_collected",
+          "frame": 99,
+          "tank": "马桶搋子"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 104,
+          "skill": "poison",
+          "tank": "马桶搋子"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 108,
+          "skill": "poison",
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            16,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 109
+        },
+        {
+          "event": "star_collected",
+          "frame": 110,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            14,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 120
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 124,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 126,
+          "skill": "freeze",
+          "tank": "马桶搋子"
+        },
+        {
+          "event": "star_collected",
+          "frame": 127,
+          "tank": "马桶搋子"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_GEZxd2TSrES6nrIvR",
+      "createdAt": "2026-05-27T05:55:05.3388Z",
+      "reason": "crashed",
+      "opponentTankId": 2385,
+      "opponentTankName": "Storm Nebula Rift",
+      "rankDelta": -24,
+      "frames": 93,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 62,
+          "turns": 28,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 1,
+          "runtimeMs": 132,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "Storm Nebula Rift",
+        "opponent": {
+          "shotsFired": 5,
+          "shotsHit": 1,
+          "shotsWall": 4,
+          "moves": 52,
+          "turns": 31,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 143,
+          "diagnosis": "most shots crashed into walls; never used its skill"
+        }
+      },
+      "tags": [
+        "shot-death",
+        "late-freeze-no-kill"
+      ],
+      "notes": [
+        "shot by Storm Nebula Rift at frame 92",
+        "freeze at frame 80, terminal 92"
+      ],
+      "lastActions": [
+        {
+          "frame": 81,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 82,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 83,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            10
+          ]
+        },
+        {
+          "frame": 84,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 85,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            10
+          ]
+        },
+        {
+          "frame": 86,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 87,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            11
+          ]
+        },
+        {
+          "frame": 88,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            12
+          ]
+        },
+        {
+          "frame": 89,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            16,
+            13
+          ]
+        },
+        {
+          "frame": 90,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 91,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            13
+          ]
+        },
+        {
+          "frame": 92,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            4,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 8,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "c2a5a1ee",
+          "direction": "left",
+          "event": "fire",
+          "frame": 11,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "at": [
+            5,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 18
+        },
+        {
+          "event": "star_collected",
+          "frame": 29,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "a811a066",
+          "direction": "left",
+          "event": "fire",
+          "frame": 32,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "at": [
+            13,
+            5
+          ],
+          "event": "star_spawned",
+          "frame": 39
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 40,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 42,
+          "skill": "freeze",
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "885f667b",
+          "direction": "up",
+          "event": "fire",
+          "frame": 45,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "event": "star_collected",
+          "frame": 62,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "at": [
+            1,
+            10
+          ],
+          "event": "star_spawned",
+          "frame": 72
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 80,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 82,
+          "skill": "freeze",
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "48834145",
+          "direction": "right",
+          "event": "fire",
+          "frame": 84,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "006852f3",
+          "direction": "down",
+          "event": "fire",
+          "frame": 91,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "bullet": "006852f3",
+          "direction": "down",
+          "event": "shot_hit",
+          "frame": 92,
+          "tank": "Storm Nebula Rift"
+        },
+        {
+          "by": "Storm Nebula Rift",
+          "event": "crashed",
+          "frame": 92,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_1uYZIiFSRD45R89E9",
+      "createdAt": "2026-05-27T05:54:47.684596Z",
+      "reason": "star",
+      "opponentTankId": 763,
+      "opponentTankName": "Rookie",
+      "rankDelta": -15,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 2,
+          "shotsHit": 0,
+          "shotsWall": 2,
+          "moves": 95,
+          "turns": 28,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 544,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "Rookie",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 0,
+          "shotsWall": 2,
+          "moves": 68,
+          "turns": 44,
+          "stars": 4,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 103,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 2-4"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            2
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            3
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            4
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            5
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            6
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            7
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            8
+          ]
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            9
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            10
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            11
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            12
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            17,
+            2
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 1,
+          "skill": "teleport",
+          "tank": "Rookie"
+        },
+        {
+          "event": "star_collected",
+          "frame": 1,
+          "tank": "Rookie"
+        },
+        {
+          "at": [
+            11,
+            5
+          ],
+          "event": "star_spawned",
+          "frame": 11
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 16,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 18,
+          "skill": "freeze",
+          "tank": "Rookie"
+        },
+        {
+          "bullet": "320768de",
+          "direction": "right",
+          "event": "fire",
+          "frame": 18,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "65d2c469",
+          "direction": "left",
+          "event": "fire",
+          "frame": 21,
+          "tank": "Rookie"
+        },
+        {
+          "event": "star_collected",
+          "frame": 38,
+          "tank": "Rookie"
+        },
+        {
+          "at": [
+            9,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 48
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 49,
+          "skill": "teleport",
+          "tank": "Rookie"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 51,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 53,
+          "skill": "freeze",
+          "tank": "Rookie"
+        },
+        {
+          "bullet": "6d90b6a1",
+          "direction": "right",
+          "event": "fire",
+          "frame": 56,
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 67,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            14,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 77
+        },
+        {
+          "event": "star_collected",
+          "frame": 86,
+          "tank": "Rookie"
+        },
+        {
+          "at": [
+            11,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 96
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 97,
+          "skill": "teleport",
+          "tank": "Rookie"
+        },
+        {
+          "event": "star_collected",
+          "frame": 97,
+          "tank": "Rookie"
+        },
+        {
+          "at": [
+            13,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 107
+        },
+        {
+          "event": "star_collected",
+          "frame": 121,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "16dc8420",
+          "direction": "right",
+          "event": "fire",
+          "frame": 122,
+          "tank": "Rookie"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_9gokMi5cPTZFITLOP",
+      "createdAt": "2026-05-27T05:54:40.446547Z",
+      "reason": "crashed",
+      "opponentTankId": 2660,
+      "opponentTankName": "Carrick3",
+      "rankDelta": -16,
+      "frames": 19,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 15,
+          "turns": 3,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 1,
+          "runtimeMs": 9,
+          "diagnosis": "never used its skill"
+        },
+        "opponentName": "Carrick3",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 1,
+          "shotsWall": 0,
+          "moves": 11,
+          "turns": 3,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 32,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "skill-unused",
+        "shot-death"
+      ],
+      "notes": [
+        "shot by Carrick3 at frame 18"
+      ],
+      "lastActions": [
+        {
+          "frame": 7,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            2
+          ]
+        },
+        {
+          "frame": 8,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            2
+          ]
+        },
+        {
+          "frame": 9,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            2
+          ]
+        },
+        {
+          "frame": 10,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            2
+          ]
+        },
+        {
+          "frame": 11,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            2
+          ]
+        },
+        {
+          "frame": 12,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            2
+          ]
+        },
+        {
+          "frame": 13,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            2
+          ]
+        },
+        {
+          "frame": 14,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            15,
+            2
+          ]
+        },
+        {
+          "frame": 15,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 16,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 17,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            14,
+            2
+          ]
+        },
+        {
+          "frame": 18,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            13,
+            2
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            11,
+            2
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 10,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 12,
+          "skill": "cloak",
+          "tank": "Carrick3"
+        },
+        {
+          "bullet": "82118cdc",
+          "direction": "left",
+          "event": "fire",
+          "frame": 18,
+          "tank": "Carrick3"
+        },
+        {
+          "bullet": "82118cdc",
+          "direction": "left",
+          "event": "shot_hit",
+          "frame": 18,
+          "tank": "Carrick3"
+        },
+        {
+          "by": "Carrick3",
+          "event": "crashed",
+          "frame": 18,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_3kAcgqAGRZRHMycOc",
+      "createdAt": "2026-05-27T05:54:33.709358Z",
+      "reason": "star",
+      "opponentTankId": 2362,
+      "opponentTankName": "CodexDuo",
+      "rankDelta": -15,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 17,
+          "turns": 110,
+          "stars": 0,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 96,
+          "diagnosis": "turned much more than it moved; lost the star race; never used its skill"
+        },
+        "opponentName": "CodexDuo",
+        "opponent": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 12,
+          "turns": 116,
+          "stars": 1,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 81,
+          "diagnosis": "turned much more than it moved"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "skill-unused",
+        "turn-loop",
+        "star-approach-turning"
+      ],
+      "notes": [
+        "stars 0-1",
+        "21 turns / 0 moves in final 20 frames",
+        "after star frame 22: 105 turns / 1 moves"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 117,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 118,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 119,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 120,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 121,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 122,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 124,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 125,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 126,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 127,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            17,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 3,
+          "skill": "boost",
+          "tank": "CodexDuo"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 9,
+          "skill": "boost",
+          "tank": "CodexDuo"
+        },
+        {
+          "event": "star_collected",
+          "frame": 12,
+          "tank": "CodexDuo"
+        },
+        {
+          "at": [
+            9,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 22
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_A14dFVRqNlD6aFuzm",
+      "createdAt": "2026-05-27T05:50:24.12409Z",
+      "reason": "crashed",
+      "opponentTankId": 2434,
+      "opponentTankName": "ChairTank",
+      "rankDelta": -21,
+      "frames": 42,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 28,
+          "turns": 12,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 121,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "ChairTank",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 1,
+          "shotsWall": 1,
+          "moves": 23,
+          "turns": 15,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 8,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "shot-death",
+        "star-approach-turning"
+      ],
+      "notes": [
+        "stars 0-1",
+        "shot by ChairTank at frame 41",
+        "after star frame 24: 9 turns / 8 moves"
+      ],
+      "lastActions": [
+        {
+          "frame": 30,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 31,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            3
+          ]
+        },
+        {
+          "frame": 32,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 33,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 34,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            1,
+            3
+          ]
+        },
+        {
+          "frame": 35,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 36,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            1,
+            2
+          ]
+        },
+        {
+          "frame": 37,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 38,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 39,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            1,
+            3
+          ]
+        },
+        {
+          "frame": 40,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 41,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            1,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 14,
+          "tank": "ChairTank"
+        },
+        {
+          "at": [
+            10,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 24
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 25,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 27,
+          "skill": "freeze",
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "ec3a31da",
+          "direction": "up",
+          "event": "fire",
+          "frame": 33,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "bfeb3540",
+          "direction": "left",
+          "event": "fire",
+          "frame": 41,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "bfeb3540",
+          "direction": "left",
+          "event": "shot_hit",
+          "frame": 41,
+          "tank": "ChairTank"
+        },
+        {
+          "by": "ChairTank",
+          "event": "crashed",
+          "frame": 41,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_GpQmvuqrVar8Aos9R",
+      "createdAt": "2026-05-27T05:47:14.719135Z",
+      "reason": "crashed",
+      "opponentTankId": 2434,
+      "opponentTankName": "ChairTank",
+      "rankDelta": -19,
+      "frames": 27,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 17,
+          "turns": 9,
+          "stars": 1,
+          "skillUsed": 0,
+          "crashes": 1,
+          "runtimeMs": 24,
+          "diagnosis": "never used its skill"
+        },
+        "opponentName": "ChairTank",
+        "opponent": {
+          "shotsFired": 1,
+          "shotsHit": 1,
+          "shotsWall": 0,
+          "moves": 15,
+          "turns": 10,
+          "stars": 0,
+          "skillUsed": 0,
+          "crashes": 0,
+          "runtimeMs": 10,
+          "diagnosis": "never used its skill"
+        }
+      },
+      "tags": [
+        "skill-unused",
+        "shot-death"
+      ],
+      "notes": [
+        "shot by ChairTank at frame 26"
+      ],
+      "lastActions": [
+        {
+          "frame": 15,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            4
+          ]
+        },
+        {
+          "frame": 16,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 17,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            12,
+            3
+          ]
+        },
+        {
+          "frame": 18,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 19,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            3
+          ]
+        },
+        {
+          "frame": 20,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            3
+          ]
+        },
+        {
+          "frame": 21,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            3
+          ]
+        },
+        {
+          "frame": 22,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            3
+          ]
+        },
+        {
+          "frame": 23,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 24,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 25,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 26,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            11,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 19,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "410ec0ff",
+          "direction": "up",
+          "event": "fire",
+          "frame": 23,
+          "tank": "ChairTank"
+        },
+        {
+          "bullet": "410ec0ff",
+          "direction": "up",
+          "event": "shot_hit",
+          "frame": 26,
+          "tank": "ChairTank"
+        },
+        {
+          "by": "ChairTank",
+          "event": "crashed",
+          "frame": 26,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_ElcEhZDOYPc2Mlook",
+      "createdAt": "2026-05-27T05:46:29.849377Z",
+      "reason": "runTime",
+      "opponentTankId": 39,
+      "opponentTankName": "USAMI05ZETA",
+      "rankDelta": -19,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 2,
+          "shotsHit": 0,
+          "shotsWall": 2,
+          "moves": 84,
+          "turns": 39,
+          "stars": 2,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 233,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "USAMI05ZETA",
+        "opponent": {
+          "shotsFired": 3,
+          "shotsHit": 0,
+          "shotsWall": 3,
+          "moves": 70,
+          "turns": 47,
+          "stars": 2,
+          "skillUsed": 3,
+          "crashes": 0,
+          "runtimeMs": 146,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "unclassified"
+      ],
+      "notes": [],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            3,
+            5
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            5
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 120,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            6
+          ]
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            7
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            8
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            3,
+            8
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            8
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            5,
+            8
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            8
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            15,
+            13
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "event": "star_collected",
+          "frame": 3,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "at": [
+            4,
+            12
+          ],
+          "event": "star_spawned",
+          "frame": 13
+        },
+        {
+          "bullet": "fb46c6ed",
+          "direction": "down",
+          "event": "fire",
+          "frame": 25,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "bullet": "afc97fcb",
+          "direction": "down",
+          "event": "fire",
+          "frame": 26,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 31,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "event": "star_collected",
+          "frame": 31,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 39,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "at": [
+            9,
+            10
+          ],
+          "event": "star_spawned",
+          "frame": 41
+        },
+        {
+          "bullet": "22226144",
+          "direction": "left",
+          "event": "fire",
+          "frame": 44,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 45,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 47,
+          "skill": "freeze",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "event": "star_collected",
+          "frame": 54,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            8,
+            13
+          ],
+          "event": "star_spawned",
+          "frame": 64
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 65,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 73,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 81,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 83,
+          "skill": "freeze",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "bullet": "b286ab2c",
+          "direction": "right",
+          "event": "fire",
+          "frame": 83,
+          "tank": "oopstom first"
+        },
+        {
+          "bullet": "15bd18f4",
+          "direction": "right",
+          "event": "fire",
+          "frame": 89,
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 95,
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "at": [
+            15,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 105
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 113,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 121,
+          "skill": "cloak",
+          "tank": "USAMI05ZETA"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_Fpn05H4CMff9SR2x6",
+      "createdAt": "2026-05-27T05:46:18.153242Z",
+      "reason": "star",
+      "opponentTankId": 2305,
+      "opponentTankName": "NOah",
+      "rankDelta": -17,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 86,
+          "turns": 39,
+          "stars": 0,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 399,
+          "diagnosis": "lost the star race"
+        },
+        "opponentName": "NOah",
+        "opponent": {
+          "shotsFired": 0,
+          "shotsHit": 0,
+          "shotsWall": 0,
+          "moves": 82,
+          "turns": 47,
+          "stars": 5,
+          "skillUsed": 4,
+          "crashes": 0,
+          "runtimeMs": 458,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 0-5"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            8
+          ]
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            8
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            11,
+            8
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 120,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            10,
+            8
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            8
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            8,
+            8
+          ]
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            7,
+            8
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            8
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            5,
+            8
+          ]
+        },
+        {
+          "frame": 127,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            8
+          ]
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            14,
+            1
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 1,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 7,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 12,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 14,
+          "skill": "freeze",
+          "tank": "NOah"
+        },
+        {
+          "event": "star_collected",
+          "frame": 16,
+          "tank": "NOah"
+        },
+        {
+          "at": [
+            17,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 26
+        },
+        {
+          "event": "star_collected",
+          "frame": 36,
+          "tank": "NOah"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 37,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 43,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "at": [
+            6,
+            4
+          ],
+          "event": "star_spawned",
+          "frame": 46
+        },
+        {
+          "event": "star_collected",
+          "frame": 62,
+          "tank": "NOah"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 69,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "at": [
+            4,
+            13
+          ],
+          "event": "star_spawned",
+          "frame": 72
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 75,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 97,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 99,
+          "skill": "freeze",
+          "tank": "NOah"
+        },
+        {
+          "event": "star_collected",
+          "frame": 100,
+          "tank": "NOah"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 106,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "at": [
+            12,
+            11
+          ],
+          "event": "star_spawned",
+          "frame": 110
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 112,
+          "skill": "boost",
+          "tank": "NOah"
+        },
+        {
+          "event": "star_collected",
+          "frame": 117,
+          "tank": "NOah"
+        },
+        {
+          "at": [
+            9,
+            6
+          ],
+          "event": "star_spawned",
+          "frame": 127
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_4820bghKxbc87ucW0",
+      "createdAt": "2026-05-27T05:46:10.889482Z",
+      "reason": "crashed",
+      "opponentTankId": 439,
+      "opponentTankName": "广告位招租",
+      "rankDelta": -25,
+      "frames": 50,
+      "stats": {
+        "me": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 30,
+          "turns": 17,
+          "stars": 0,
+          "skillUsed": 1,
+          "crashes": 1,
+          "runtimeMs": 150,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "广告位招租",
+        "opponent": {
+          "shotsFired": 5,
+          "shotsHit": 1,
+          "shotsWall": 4,
+          "moves": 30,
+          "turns": 11,
+          "stars": 1,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 34,
+          "diagnosis": "most shots crashed into walls"
+        }
+      },
+      "tags": [
+        "lost-star-race",
+        "shot-death",
+        "late-freeze-no-kill",
+        "star-approach-turning"
+      ],
+      "notes": [
+        "stars 0-1",
+        "shot by 广告位招租 at frame 49",
+        "freeze at frame 44, terminal 49",
+        "after star frame 31: 10 turns / 7 moves"
+      ],
+      "lastActions": [
+        {
+          "frame": 38,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            2
+          ]
+        },
+        {
+          "frame": 39,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 40,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            9,
+            1
+          ]
+        },
+        {
+          "frame": 41,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 42,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 43,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 44,
+          "event": "skill_cast",
+          "tank": "oopstom first",
+          "skill": "freeze"
+        },
+        {
+          "frame": 45,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "left"
+        },
+        {
+          "frame": 46,
+          "event": "fire",
+          "tank": "oopstom first",
+          "direction": "down"
+        },
+        {
+          "frame": 47,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 48,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 49,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            4,
+            9
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "bullet": "ab1d544c",
+          "direction": "left",
+          "event": "fire",
+          "frame": 7,
+          "tank": "广告位招租"
+        },
+        {
+          "bullet": "90321bfd",
+          "direction": "left",
+          "event": "fire",
+          "frame": 15,
+          "tank": "广告位招租"
+        },
+        {
+          "bullet": "998c186a",
+          "direction": "left",
+          "event": "fire",
+          "frame": 20,
+          "tank": "广告位招租"
+        },
+        {
+          "event": "star_collected",
+          "frame": 21,
+          "tank": "广告位招租"
+        },
+        {
+          "at": [
+            12,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 31
+        },
+        {
+          "bullet": "fb0dc216",
+          "direction": "up",
+          "event": "fire",
+          "frame": 32,
+          "tank": "广告位招租"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 44,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 46,
+          "skill": "freeze",
+          "tank": "广告位招租"
+        },
+        {
+          "bullet": "85bed555",
+          "direction": "down",
+          "event": "fire",
+          "frame": 46,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 46,
+          "skill": "shield",
+          "tank": "广告位招租"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 47,
+          "skill": "shield",
+          "tank": "广告位招租"
+        },
+        {
+          "bullet": "9e95a0d6",
+          "direction": "up",
+          "event": "fire",
+          "frame": 48,
+          "tank": "广告位招租"
+        },
+        {
+          "bullet": "9e95a0d6",
+          "direction": "up",
+          "event": "shot_hit",
+          "frame": 49,
+          "tank": "广告位招租"
+        },
+        {
+          "by": "广告位招租",
+          "event": "crashed",
+          "frame": 49,
+          "tank": "oopstom first"
+        }
+      ]
+    },
+    {
+      "matchUrlId": "mat_HWqOf7k0rSbG4V008",
+      "createdAt": "2026-05-27T05:46:00.036497Z",
+      "reason": "star",
+      "opponentTankId": 868,
+      "opponentTankName": "11 #868",
+      "rankDelta": -23,
+      "frames": 128,
+      "stats": {
+        "me": {
+          "shotsFired": 1,
+          "shotsHit": 0,
+          "shotsWall": 1,
+          "moves": 80,
+          "turns": 41,
+          "stars": 2,
+          "skillUsed": 1,
+          "crashes": 0,
+          "runtimeMs": 254,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        },
+        "opponentName": "11 #868",
+        "opponent": {
+          "shotsFired": 2,
+          "shotsHit": 0,
+          "shotsWall": 2,
+          "moves": 82,
+          "turns": 39,
+          "stars": 3,
+          "skillUsed": 2,
+          "crashes": 0,
+          "runtimeMs": 644,
+          "diagnosis": "no obvious single failure pattern; inspect key events for timing and positioning"
+        }
+      },
+      "tags": [
+        "lost-star-race"
+      ],
+      "notes": [
+        "stars 2-3"
+      ],
+      "lastActions": [
+        {
+          "frame": 116,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 117,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            11
+          ]
+        },
+        {
+          "frame": 118,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            12
+          ]
+        },
+        {
+          "frame": 119,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            6,
+            13
+          ]
+        },
+        {
+          "frame": 120,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 121,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            5,
+            13
+          ]
+        },
+        {
+          "frame": 122,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            4,
+            13
+          ]
+        },
+        {
+          "frame": 123,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            3,
+            13
+          ]
+        },
+        {
+          "frame": 124,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            2,
+            13
+          ]
+        },
+        {
+          "frame": 125,
+          "event": "move",
+          "tank": "oopstom first",
+          "to": [
+            1,
+            13
+          ]
+        },
+        {
+          "frame": 126,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        },
+        {
+          "frame": 127,
+          "event": "turn",
+          "tank": "oopstom first",
+          "direction": "right"
+        }
+      ],
+      "keyEvents": [
+        {
+          "at": [
+            1,
+            7
+          ],
+          "event": "star_spawned",
+          "frame": 0
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 5,
+          "skill": "freeze",
+          "tank": "11 #868"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 7,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "event": "star_collected",
+          "frame": 11,
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            16,
+            9
+          ],
+          "event": "star_spawned",
+          "frame": 21
+        },
+        {
+          "event": "star_collected",
+          "frame": 44,
+          "tank": "11 #868"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 47,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 49,
+          "skill": "freeze",
+          "tank": "11 #868"
+        },
+        {
+          "bullet": "3705aa2d",
+          "direction": "right",
+          "event": "fire",
+          "frame": 49,
+          "tank": "oopstom first"
+        },
+        {
+          "action": "cast",
+          "event": "skill_cast",
+          "frame": 52,
+          "skill": "freeze",
+          "tank": "11 #868"
+        },
+        {
+          "action": "expired",
+          "event": "skill_expired",
+          "frame": 54,
+          "skill": "freeze",
+          "tank": "oopstom first"
+        },
+        {
+          "at": [
+            7,
+            3
+          ],
+          "event": "star_spawned",
+          "frame": 54
+        },
+        {
+          "bullet": "6a631027",
+          "direction": "left",
+          "event": "fire",
+          "frame": 60,
+          "tank": "11 #868"
+        },
+        {
+          "bullet": "77e11b16",
+          "direction": "up",
+          "event": "fire",
+          "frame": 62,
+          "tank": "11 #868"
+        },
+        {
+          "event": "star_collected",
+          "frame": 79,
+          "tank": "11 #868"
+        },
+        {
+          "at": [
+            7,
+            2
+          ],
+          "event": "star_spawned",
+          "frame": 89
+        },
+        {
+          "event": "star_collected",
+          "frame": 94,
+          "tank": "11 #868"
+        },
+        {
+          "at": [
+            6,
+            13
+          ],
+          "event": "star_spawned",
+          "frame": 104
+        },
+        {
+          "event": "star_collected",
+          "frame": 119,
+          "tank": "oopstom first"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "generatedAt": "2026-05-27T04:32:11.929Z",
+  "tank": {
+    "id": 2501,
+    "name": "Oopstom Second",
+    "skillType": "cloak",
+    "codeVersion": 3,
+    "codeHash": "f561b95ef0ac586bb44beb67dd0056fd3f2d5e863c81fde3f9cf510b35470fbf",
+    "rankScore": 1559,
+    "rankTier": "master",
+    "rankDivision": 3,
+    "rankPoints": 59
+  },
+  "window": {
+    "newest": "2026-05-27T04:30:58.228496Z",
+    "oldest": "2026-05-27T03:37:33.540221Z",
+    "total": 100,
+    "hasMore": true
+  },
+  "outcomes": {
+    "wins": 46,
+    "losses": 54,
+    "draws": 0,
+    "winRate": 0.46,
+    "rankDelta": -171,
+    "winReasons": {
+      "crashed": 31,
+      "star": 14,
+      "runTime": 1
+    },
+    "lossReasons": {
+      "runTime": 8,
+      "crashed": 38,
+      "star": 8
+    },
+    "drawReasons": {}
+  },
+  "ownCode": {
+    "hashes": {
+      "f561b95ef0ac586bb44beb67dd0056fd3f2d5e863c81fde3f9cf510b35470fbf": 100
+    },
+    "versions": {
+      "3": 100
+    }
+  },
+  "topLossOpponents": [
+    {
+      "name": "Carrick3",
+      "id": 2660,
+      "total": 9,
+      "reasons": {
+        "crashed": 8,
+        "star": 1
+      },
+      "samples": [
+        "mat_DSMYV2qvifV55Am3z",
+        "mat_0MLsbLtLe3G2sXeQa",
+        "mat_HHVXM7Rbxuj4A8lIM",
+        "mat_GXGm9OIy3fjG7DEi3",
+        "mat_61ERGND9OZM8Mqbi6"
+      ],
+      "delta": -159
+    },
+    {
+      "name": "Shiori",
+      "id": 2417,
+      "total": 6,
+      "reasons": {
+        "runTime": 2,
+        "crashed": 2,
+        "star": 2
+      },
+      "samples": [
+        "mat_8b4A0zIOFzLE3KTEz",
+        "mat_4qnWlg2zKWtC5Ax2v",
+        "mat_6ZO4EhmybUFLOEPw6",
+        "mat_7y10vHteU9cJL0CPP",
+        "mat_F9DiLhP5q6aDGHwyr"
+      ],
+      "delta": -126
+    },
+    {
+      "name": "NOah",
+      "id": 2305,
+      "total": 5,
+      "reasons": {
+        "runTime": 2,
+        "crashed": 3
+      },
+      "samples": [
+        "mat_6Vj3vBA86LR9wx9Pz",
+        "mat_1MQjkhwOrVrIgbwWx",
+        "mat_EzAxSKFvExF6C3XnO",
+        "mat_9N3q9LXrOo1K4EBwC",
+        "mat_0EIYhwagQl90lFIvh"
+      ],
+      "delta": -99
+    },
+    {
+      "name": "小白菜",
+      "id": 577,
+      "total": 4,
+      "reasons": {
+        "crashed": 4
+      },
+      "samples": [
+        "mat_7gCYK4u5F5J2iIfLZ",
+        "mat_KyBGCfVDOwtIvBm2X",
+        "mat_51Bc5MMmnr0JsQ3xy",
+        "mat_2FnfFF4Gyv4Lag6RZ"
+      ],
+      "delta": -76
+    },
+    {
+      "name": "iloveskill.com",
+      "id": 721,
+      "total": 4,
+      "reasons": {
+        "crashed": 3,
+        "runTime": 1
+      },
+      "samples": [
+        "mat_DmZ2NymtqHDLYVFPi",
+        "mat_CPuzh07VYBe7UHwd9",
+        "mat_HBbKZQ6gtDgESBXEX",
+        "mat_BFIk4o9xg4XEDT3I9"
+      ],
+      "delta": -72
+    },
+    {
+      "name": "wanxin01",
+      "id": 2350,
+      "total": 4,
+      "reasons": {
+        "star": 2,
+        "crashed": 1,
+        "runTime": 1
+      },
+      "samples": [
+        "mat_DgoTaxxYSiy5E1m6j",
+        "mat_1Kleqm9iLDZESI76N",
+        "mat_GIhQhzxHTKt1u41FL",
+        "mat_J4ItV2FgLyrJJMG58"
+      ],
+      "delta": -58
+    },
+    {
+      "name": "云原神",
+      "id": 1249,
+      "total": 3,
+      "reasons": {
+        "crashed": 3
+      },
+      "samples": [
+        "mat_70xr8oYnFZVBiEDLi",
+        "mat_5NDhp1gbjDaHfgFtm",
+        "mat_CMHULBP3zFr9SsYzz"
+      ],
+      "delta": -84
+    },
+    {
+      "name": "刑天战神",
+      "id": 752,
+      "total": 3,
+      "reasons": {
+        "crashed": 3
+      },
+      "samples": [
+        "mat_A7A73i7vVoj0TjBPW",
+        "mat_B7Xq3XX2QwEB8PKOt",
+        "mat_BnXbvF3QRjD7fur3k"
+      ],
+      "delta": -72
+    },
+    {
+      "name": "小虾米",
+      "id": 1965,
+      "total": 3,
+      "reasons": {
+        "crashed": 3
+      },
+      "samples": [
+        "mat_7S6zI3pMcP4G8s9Be",
+        "mat_2NxxHTjyzjUFnabV0",
+        "mat_2R6uCVjckZTLaWwPl"
+      ],
+      "delta": -58
+    },
+    {
+      "name": "TTHU",
+      "id": 2303,
+      "total": 3,
+      "reasons": {
+        "crashed": 2,
+        "star": 1
+      },
+      "samples": [
+        "mat_9dsdHOQE3SMEF9mXc",
+        "mat_4nxb4eZ5D067A3b0v",
+        "mat_HCorj8zEO665SrwG6"
+      ],
+      "delta": -54
+    },
+    {
+      "name": "tk2",
+      "id": 2223,
+      "total": 2,
+      "reasons": {
+        "crashed": 2
+      },
+      "samples": [
+        "mat_HMhwFxIBiaaAT2DNF",
+        "mat_DHfrp8NUzNS1qxnEJ"
+      ],
+      "delta": -48
+    },
+    {
+      "name": "KANE",
+      "id": 1904,
+      "total": 2,
+      "reasons": {
+        "crashed": 2
+      },
+      "samples": [
+        "mat_8qMBnjS0Fwv2yS3UW",
+        "mat_1m8tLxUAAoH52OXft"
+      ],
+      "delta": -42
+    },
+    {
+      "name": "caption shark",
+      "id": 2402,
+      "total": 1,
+      "reasons": {
+        "runTime": 1
+      },
+      "samples": [
+        "mat_HGGQFcmW00mJoUAUZ"
+      ],
+      "delta": -30
+    },
+    {
+      "name": "run",
+      "id": 1343,
+      "total": 1,
+      "reasons": {
+        "crashed": 1
+      },
+      "samples": [
+        "mat_6UYA4tb9imZ9v5MzN"
+      ],
+      "delta": -23
+    },
+    {
+      "name": "杀！",
+      "id": 2558,
+      "total": 1,
+      "reasons": {
+        "star": 1
+      },
+      "samples": [
+        "mat_DWPi6hI0XugLiOuFq"
+      ],
+      "delta": -23
+    }
+  ]
+}

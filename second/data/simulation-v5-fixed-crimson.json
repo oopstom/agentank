@@ -1,0 +1,65 @@
+{
+  "generatedAt": "2026-05-27T06:45:49.695Z",
+  "results": [
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "star",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    }
+  ]
+}

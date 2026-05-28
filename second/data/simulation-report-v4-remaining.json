@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-05-27T04:43:55.258Z",
+  "results": [
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "star",
+      "usedCloak": true,
+      "error": null
+    },
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "crashed",
+      "usedCloak": false,
+      "error": null
+    },
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "crashed",
+      "usedCloak": true,
+      "error": null
+    },
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "star",
+      "usedCloak": true,
+      "error": null
+    },
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "crashed",
+      "usedCloak": true,
+      "error": null
+    },
+    {
+      "version": "v4",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "winner": "me",
+      "resultReason": "crashed",
+      "usedCloak": true,
+      "error": null
+    }
+  ]
+}

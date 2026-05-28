@@ -1,0 +1,957 @@
+{
+  "generatedAt": "2026-05-27T09:08:43.749Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first"
+  },
+  "versions": [
+    {
+      "label": "baseline-v25",
+      "codeLength": 33014
+    },
+    {
+      "label": "candidate-v26",
+      "codeLength": 36856
+    }
+  ],
+  "cases": [
+    {
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion"
+    }
+  ],
+  "summary": {
+    "baseline-v25": {
+      "total": 27,
+      "wins": 0,
+      "losses": 27,
+      "draws": 0,
+      "failed": 27,
+      "crashOrRuntimeLosses": 0,
+      "byGroup": {
+        "nova-scout": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        },
+        "azure-hunter": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        },
+        "crimson-bastion": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        }
+      }
+    },
+    "candidate-v26": {
+      "total": 27,
+      "wins": 0,
+      "losses": 27,
+      "draws": 0,
+      "failed": 27,
+      "crashOrRuntimeLosses": 0,
+      "byGroup": {
+        "nova-scout": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        },
+        "azure-hunter": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        },
+        "crimson-bastion": {
+          "total": 9,
+          "wins": 0,
+          "losses": 9,
+          "draws": 0,
+          "failed": 9
+        }
+      }
+    }
+  },
+  "gate": {
+    "passed": false,
+    "baseline": "baseline-v25",
+    "candidate": "candidate-v26",
+    "reasons": [
+      "candidate had API/runtime failures"
+    ]
+  },
+  "results": [
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "baseline-v25",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    },
+    {
+      "version": "candidate-v26",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion",
+      "status": 401,
+      "ok": false,
+      "won": false,
+      "lost": true,
+      "draw": false,
+      "resultReason": "apiError",
+      "error": "invalid tank key\n"
+    }
+  ]
+}

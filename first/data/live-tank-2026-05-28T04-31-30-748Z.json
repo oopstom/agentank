@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-05-28T04:31:30.746Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "skillType": "freeze",
+    "rankScore": 1739,
+    "rankTier": "master",
+    "rankDivision": 1,
+    "rankPoints": 39
+  },
+  "skill": {
+    "type": "freeze",
+    "name": "Freeze",
+    "hasSkill": true
+  },
+  "latestCode": {
+    "version": 24,
+    "hash": "2f1cedc895d8a51da6cb8211f920f17024359b23cce1cc419349eb0e518a2784",
+    "updatedAt": "2026-05-28T04:25:43.774319Z",
+    "length": 41300
+  },
+  "standing": {
+    "rank": 150,
+    "totalPublic": 2487,
+    "isRanked": true,
+    "visibleOnTop": false
+  },
+  "maps": [
+    {
+      "id": "random",
+      "name": "随机"
+    },
+    {
+      "id": "classic",
+      "name": "经典地图"
+    },
+    {
+      "id": "arena",
+      "name": "训练场"
+    },
+    {
+      "id": "public-map-16",
+      "name": "Zen"
+    },
+    {
+      "id": "public-map-15",
+      "name": "土堆迷阵"
+    },
+    {
+      "id": "public-map-6",
+      "name": "躲猫猫"
+    },
+    {
+      "id": "public-map-1",
+      "name": "smile"
+    }
+  ],
+  "trainingBots": [
+    {
+      "id": "nova-scout",
+      "name": "Nova Scout"
+    },
+    {
+      "id": "azure-hunter",
+      "name": "Azure Hunter"
+    },
+    {
+      "id": "crimson-bastion",
+      "name": "Crimson Bastion"
+    }
+  ],
+  "simulationCooldownSeconds": 2,
+  "codeBranches": [
+    {
+      "branch": "main",
+      "label": "主分支",
+      "version": 24,
+      "codeHash": "2f1cedc895d8a51da6cb8211f920f17024359b23cce1cc419349eb0e518a2784",
+      "hasCode": true,
+      "updatedAt": "2026-05-28T04:25:43.774319Z"
+    },
+    {
+      "branch": "raid",
+      "label": "出击分支",
+      "version": 0,
+      "hasCode": false,
+      "updatedAt": "0001-01-01T00:00:00Z"
+    },
+    {
+      "branch": "multiplayer",
+      "label": "多人分支",
+      "version": 0,
+      "hasCode": false,
+      "updatedAt": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

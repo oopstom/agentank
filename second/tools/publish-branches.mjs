@@ -10,8 +10,9 @@ if (!key) {
 }
 
 const tankRoot = new URL("../", import.meta.url);
-const code = fs.readFileSync(new URL("versions/v2/code.js", tankRoot), "utf8");
 const manifest = JSON.parse(fs.readFileSync(new URL("data/publish-manifest.json", tankRoot), "utf8"));
+const codePath = manifest.codePath || "versions/v2/code.js";
+const code = fs.readFileSync(new URL(codePath, tankRoot), "utf8");
 const branches = manifest.branches;
 
 function sleep(ms) {

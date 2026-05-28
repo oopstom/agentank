@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T05:05:09.403Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 8,
+    "codeHash": "cb56757510ab9bfd99f94e33b97c4d72c0ea1585095d28c985774642cd4c81e0",
+    "submittedBy": "Codex",
+    "rankScore": 1768,
+    "rankTier": "master",
+    "rankDivision": 1,
+    "rankPoints": 68,
+    "wins": 512,
+    "losses": 448,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T05:05:09.2452Z"
+  },
+  "version": {
+    "id": 53559,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 8,
+    "codeHash": "cb56757510ab9bfd99f94e33b97c4d72c0ea1585095d28c985774642cd4c81e0",
+    "notes": "Codex iteration 2: add close-line snap-shot freeze and contested-star freeze from v7 loss events",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T05:05:09.2452Z",
+    "codeLength": 14522
+  }
+}

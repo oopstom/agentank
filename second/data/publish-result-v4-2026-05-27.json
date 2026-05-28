@@ -1,0 +1,54 @@
+{
+  "verifiedAt": "2026-05-27T05:16:47.505Z",
+  "status": 200,
+  "ok": true,
+  "tank": {
+    "id": 2501,
+    "name": "Oopstom Second",
+    "skillType": "cloak",
+    "codeVersion": 4,
+    "codeHash": "631cbc5fbdfdb40456256b22ead4384426a384006cc19104c53378f35d420fc0",
+    "rankScore": 1772,
+    "rankTier": "master",
+    "rankDivision": 1,
+    "rankPoints": 72
+  },
+  "standing": {
+    "rank": 550,
+    "totalPublic": 2376,
+    "isRanked": true,
+    "visibleOnTop": false
+  },
+  "localV4NormalizedHash": "d110b73c482923c4c3e7fe06ba79601c816ae579c8ca0ff04f9a1d352ff833cf",
+  "latestCodeNormalizedHash": "d110b73c482923c4c3e7fe06ba79601c816ae579c8ca0ff04f9a1d352ff833cf",
+  "latestMatchesLocalIgnoringTrailingWhitespace": true,
+  "branches": [
+    {
+      "branch": "main",
+      "version": 4,
+      "codeHash": "631cbc5fbdfdb40456256b22ead4384426a384006cc19104c53378f35d420fc0",
+      "submittedBy": "Codex",
+      "hasCode": true,
+      "updatedAt": "2026-05-27T05:15:14.994275Z",
+      "hashMatchesPublished": true
+    },
+    {
+      "branch": "raid",
+      "version": 3,
+      "codeHash": "631cbc5fbdfdb40456256b22ead4384426a384006cc19104c53378f35d420fc0",
+      "submittedBy": "Codex",
+      "hasCode": true,
+      "updatedAt": "2026-05-27T05:15:15.526865Z",
+      "hashMatchesPublished": true
+    },
+    {
+      "branch": "multiplayer",
+      "version": 3,
+      "codeHash": "631cbc5fbdfdb40456256b22ead4384426a384006cc19104c53378f35d420fc0",
+      "submittedBy": "Codex",
+      "hasCode": true,
+      "updatedAt": "2026-05-27T05:15:18.555361Z",
+      "hashMatchesPublished": true
+    }
+  ]
+}

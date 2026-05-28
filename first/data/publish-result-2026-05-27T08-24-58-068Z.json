@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T08:24:58.066Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 20,
+    "codeHash": "f9659c33d25f03bd9e1d212ffe76bfb72c53e1d95908bb6c43cfb41ab78ded39",
+    "submittedBy": "Codex",
+    "rankScore": 1807,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 7,
+    "wins": 684,
+    "losses": 621,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T08:24:58.023838Z"
+  },
+  "version": {
+    "id": 54229,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 20,
+    "codeHash": "f9659c33d25f03bd9e1d212ffe76bfb72c53e1d95908bb6c43cfb41ab78ded39",
+    "notes": "v24 pre-star lane fire and post-star break-line routing",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T08:24:58.023838Z",
+    "codeLength": 31160
+  }
+}

@@ -1,10 +1,10 @@
 {
   "tankId": 2501,
   "tankName": "Oopstom Second",
-  "candidateVersion": "v2",
+  "candidateVersion": "v5",
   "submittedBy": "Codex",
   "branches": ["main", "raid", "multiplayer"],
-  "notes": "Cloak-aware v2: improved bullet and lane threat handling, safer star pathing, dirt clearing, visible enemy pressure, and shared main/raid/multiplayer baseline.",
+  "notes": "Agentic v5: adds contested near-star arbitration, softer tactical edge-trap costing, stricter remembered-shot discipline, and earlier bullet urgency while preserving the v4 cloak/hidden-enemy core.",
   "requiresUserConfirmationBeforePublish": true,
-  "codePath": "versions/v2/code.js"
+  "codePath": "versions/v5/code.js"
 }

@@ -1,0 +1,10 @@
+{"type":"match","completed":1,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":289,"opponentTankName":"ObjectA","rankDelta":18,"afterRankScore":2458,"matchUrlId":"mat_LXFmJ0PLJqD2FrTO2"}
+{"type":"match","completed":2,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1148,"opponentTankName":"Bolun","rankDelta":-15,"afterRankScore":2461,"matchUrlId":"mat_BBHKLlloiPb8wNueO"}
+{"type":"match","completed":3,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":2147,"opponentTankName":"A","rankDelta":22,"afterRankScore":2483,"matchUrlId":"mat_GgPgdMjFocp96scMt"}
+{"type":"match","completed":4,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1004,"opponentTankName":"广式双马尾","rankDelta":-15,"afterRankScore":2468,"matchUrlId":"mat_LUyBCnNSzBR7ogXZU"}
+{"type":"match","completed":5,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1021,"opponentTankName":"long2ice","rankDelta":-19,"afterRankScore":2449,"matchUrlId":"mat_BXiCd5Ed9l9IfCiZr"}
+{"type":"match","completed":6,"targetCount":10,"won":false,"resultReason":"star","opponentTankId":1631,"opponentTankName":"AngelLost","rankDelta":-15,"afterRankScore":2434,"matchUrlId":"mat_CvWbPNxzNV6L5FVTM"}
+{"type":"match","completed":7,"targetCount":10,"won":false,"resultReason":"runTime","opponentTankId":2147,"opponentTankName":"A","rankDelta":-17,"afterRankScore":2417,"matchUrlId":"mat_EIYViKhX4i3FELhhA"}
+{"type":"match","completed":8,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1972,"opponentTankName":"DETHGORF 1","rankDelta":-13,"afterRankScore":2404,"matchUrlId":"mat_4AVr8iunkto2AgYV7"}
+{"type":"match","completed":9,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":802,"opponentTankName":"zero","rankDelta":-26,"afterRankScore":2378,"matchUrlId":"mat_FbJlsC04DEhLxdwg6"}
+{"type":"match","completed":10,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":124,"opponentTankName":"Revert","rankDelta":-24,"afterRankScore":2354,"matchUrlId":"mat_FtnEeh1ttKB3hiJqC"}

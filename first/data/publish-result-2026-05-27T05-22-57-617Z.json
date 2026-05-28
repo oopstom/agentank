@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T05:22:57.614Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 9,
+    "codeHash": "6175ba5500b87dbe8187c76f55015b27b2835e34803467214e9ba48582236ac8",
+    "submittedBy": "Codex",
+    "rankScore": 1705,
+    "rankTier": "master",
+    "rankDivision": 1,
+    "rankPoints": 5,
+    "wins": 517,
+    "losses": 455,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T05:22:57.356228Z"
+  },
+  "version": {
+    "id": 53616,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 9,
+    "codeHash": "6175ba5500b87dbe8187c76f55015b27b2835e34803467214e9ba48582236ac8",
+    "notes": "Codex iteration 3: preserve star tempo by skipping distant turn-to-shoot when a star is active",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T05:22:57.356228Z",
+    "codeLength": 14722
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T09:14:13.665Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 22,
+    "codeHash": "aecdefcdb05f1d8abde0299ae94fc278ca9d40b842a89b87997899e22c202a96",
+    "submittedBy": "Codex",
+    "rankScore": 2186,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 386,
+    "wins": 797,
+    "losses": 717,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T09:14:13.523991Z"
+  },
+  "version": {
+    "id": 54419,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 22,
+    "codeHash": "aecdefcdb05f1d8abde0299ae94fc278ca9d40b842a89b87997899e22c202a96",
+    "notes": "v26 post-star snake evasion to safe zone",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T09:14:13.523991Z",
+    "codeLength": 36855
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "generatedAt": "2026-05-27T04:52:46.638Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first"
+  },
+  "versions": [
+    {
+      "label": "live-v6",
+      "codeLength": 18994
+    },
+    {
+      "label": "stable-v5",
+      "codeLength": 13584
+    }
+  ],
+  "cases": [
+    {
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion"
+    },
+    {
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion"
+    }
+  ],
+  "summary": {
+    "live-v6": {
+      "total": 27,
+      "wins": 26,
+      "losses": 0,
+      "draws": 1,
+      "failed": 0,
+      "crashOrRuntimeLosses": 1,
+      "byGroup": {
+        "nova-scout": {
+          "total": 9,
+          "wins": 8,
+          "losses": 0,
+          "draws": 1,
+          "failed": 0
+        },
+        "azure-hunter": {
+          "total": 9,
+          "wins": 9,
+          "losses": 0,
+          "draws": 0,
+          "failed": 0
+        },
+        "crimson-bastion": {
+          "total": 9,
+          "wins": 9,
+          "losses": 0,
+          "draws": 0,
+          "failed": 0
+        }
+      }
+    },
+    "stable-v5": {
+      "total": 27,
+      "wins": 27,
+      "losses": 0,
+      "draws": 0,
+      "failed": 0,
+      "crashOrRuntimeLosses": 0,
+      "byGroup": {
+        "nova-scout": {
+          "total": 9,
+          "wins": 9,
+          "losses": 0,
+          "draws": 0,
+          "failed": 0
+        },
+        "azure-hunter": {
+          "total": 9,
+          "wins": 9,
+          "losses": 0,
+          "draws": 0,
+          "failed": 0
+        },
+        "crimson-bastion": {
+          "total": 9,
+          "wins": 9,
+          "losses": 0,
+          "draws": 0,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "gate": {
+    "passed": true,
+    "baseline": "live-v6",
+    "candidate": "stable-v5",
+    "reasons": []
+  },
+  "results": [
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": false,
+      "lost": false,
+      "draw": true,
+      "resultReason": "crashed",
+      "winnerName": "training-bot",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "live-v6",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "nova-scout",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "nova-scout",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "classic",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "arena",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-16",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-15",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-6",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "public-map-1",
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "azure-hunter",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "azure-hunter",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "classic",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "arena",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-16",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-15",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "star",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-6",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "public-map-1",
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 1,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 2,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    },
+    {
+      "version": "stable-v5",
+      "opponentId": "crimson-bastion",
+      "mapId": "random",
+      "randomRun": 3,
+      "group": "crimson-bastion",
+      "status": 200,
+      "ok": true,
+      "won": true,
+      "lost": false,
+      "draw": false,
+      "resultReason": "crashed",
+      "winnerName": "me",
+      "error": null
+    }
+  ]
+}

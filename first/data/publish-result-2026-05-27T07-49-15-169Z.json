@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T07:49:15.168Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 19,
+    "codeHash": "cde84fcc090c2b67c25173116b35ead93d202592ae47a2a328025e543412b9ed",
+    "submittedBy": "Codex",
+    "rankScore": 1274,
+    "rankTier": "diamond",
+    "rankDivision": 3,
+    "rankPoints": 74,
+    "wins": 565,
+    "losses": 528,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T07:49:15.040495Z"
+  },
+  "version": {
+    "id": 54104,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 19,
+    "codeHash": "cde84fcc090c2b67c25173116b35ead93d202592ae47a2a328025e543412b9ed",
+    "notes": "v23 rewrite: ctx risk arbitration with freeze kill/star/line control",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T07:49:15.040495Z",
+    "codeLength": 27831
+  }
+}

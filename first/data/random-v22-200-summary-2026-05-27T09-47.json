@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-05-27T09:47:45.4456642Z",
+  "sourceFiles": [
+    "random-challenges-2026-05-27T09-24-39-752Z.jsonl",
+    "random-challenges-2026-05-27T09-25-43-571Z.jsonl",
+    "random-challenges-2026-05-27T09-26-44-588Z.jsonl",
+    "random-challenges-2026-05-27T09-27-51-938Z.jsonl",
+    "random-challenges-2026-05-27T09-28-55-332Z.jsonl",
+    "random-challenges-2026-05-27T09-30-00-398Z.jsonl",
+    "random-challenges-2026-05-27T09-31-11-400Z.jsonl",
+    "random-challenges-2026-05-27T09-32-21-100Z.jsonl",
+    "random-challenges-2026-05-27T09-33-28-248Z.jsonl",
+    "random-challenges-2026-05-27T09-34-35-657Z.jsonl",
+    "random-challenges-2026-05-27T09-35-40-847Z.jsonl",
+    "random-challenges-2026-05-27T09-36-45-281Z.jsonl",
+    "random-challenges-2026-05-27T09-37-56-744Z.jsonl",
+    "random-challenges-2026-05-27T09-39-04-343Z.jsonl",
+    "random-challenges-2026-05-27T09-40-11-246Z.jsonl",
+    "random-challenges-2026-05-27T09-41-16-606Z.jsonl",
+    "random-challenges-2026-05-27T09-42-21-826Z.jsonl",
+    "random-challenges-2026-05-27T09-43-27-732Z.jsonl",
+    "random-challenges-2026-05-27T09-44-29-776Z.jsonl",
+    "random-challenges-2026-05-27T09-45-41-594Z.jsonl"
+  ],
+  "total": 200,
+  "wins": 91,
+  "losses": 109,
+  "draws": 0,
+  "winRate": 0.455,
+  "rankDelta": -251.0,
+  "failures": 0,
+  "byReason": {
+    "star": 48,
+    "runTime": 13,
+    "crashed": 138,
+    "timeout": 1
+  },
+  "lossReasons": {
+    "star": 20,
+    "runTime": 13,
+    "crashed": 75,
+    "timeout": 1
+  },
+  "winReasons": {
+    "star": 28,
+    "crashed": 63
+  },
+  "topOpponents": [
+    {
+      "opponent": "long2ice#1021",
+      "total": 13,
+      "wins": 6,
+      "losses": 7,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "A#2147",
+      "total": 13,
+      "wins": 7,
+      "losses": 6,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "小强#1394",
+      "total": 10,
+      "wins": 3,
+      "losses": 7,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "大虾#1906",
+      "total": 9,
+      "wins": 6,
+      "losses": 3,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "广式双马尾#1004",
+      "total": 9,
+      "wins": 5,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "DETHGORF 1#1972",
+      "total": 8,
+      "wins": 3,
+      "losses": 5,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "ObjectA#289",
+      "total": 7,
+      "wins": 6,
+      "losses": 1,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "小黑#1320",
+      "total": 7,
+      "wins": 2,
+      "losses": 5,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "推土机#773",
+      "total": 7,
+      "wins": 4,
+      "losses": 3,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "Hyper-Quantum Supert#2212",
+      "total": 6,
+      "wins": 2,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "DKAGENT#8",
+      "total": 6,
+      "wins": 3,
+      "losses": 3,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "aNewHand#1100",
+      "total": 6,
+      "wins": 2,
+      "losses": 4,
+      "rankDelta": 0.0
+    }
+  ],
+  "topLossOpponents": [
+    {
+      "opponent": "long2ice#1021",
+      "total": 7,
+      "wins": 0,
+      "losses": 7,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "小强#1394",
+      "total": 7,
+      "wins": 0,
+      "losses": 7,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "A#2147",
+      "total": 6,
+      "wins": 0,
+      "losses": 6,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "广告招租 #504#504",
+      "total": 6,
+      "wins": 0,
+      "losses": 6,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "小黑#1320",
+      "total": 5,
+      "wins": 0,
+      "losses": 5,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "DETHGORF 1#1972",
+      "total": 5,
+      "wins": 0,
+      "losses": 5,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "AngelLost#1631",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "Hyper-Quantum Supert#2212",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "望京尼克斯#2184",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "aNewHand#1100",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "KAI#1905",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    },
+    {
+      "opponent": "国模天花板#847",
+      "total": 4,
+      "wins": 0,
+      "losses": 4,
+      "rankDelta": 0.0
+    }
+  ],
+  "verifiedMatches": 200,
+  "verifiedWins": 91,
+  "verifiedLosses": 109,
+  "verifiedDraws": 0,
+  "missingFromRecentMatches": [],
+  "firstMatch": "mat_BW6guWWoE7hFQQxpX",
+  "lastMatch": "mat_C6Qu07zAwmGKTyNmk"
+}

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T05:53:42.938Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 13,
+    "codeHash": "083f194845f7b12b13b21f834957ddcdb56a9125850d1c985e518b7f58327fb2",
+    "submittedBy": "Codex",
+    "rankScore": 1564,
+    "rankTier": "master",
+    "rankDivision": 3,
+    "rankPoints": 64,
+    "wins": 527,
+    "losses": 473,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T05:53:42.865305Z"
+  },
+  "version": {
+    "id": 53710,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 13,
+    "codeHash": "083f194845f7b12b13b21f834957ddcdb56a9125850d1c985e518b7f58327fb2",
+    "notes": "v13: snap-threat freeze now immediately turns/fires on existing shot line",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T05:53:42.865305Z",
+    "codeLength": 14712
+  }
+}

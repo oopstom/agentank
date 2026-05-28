@@ -1,0 +1,10 @@
+{"type":"match","completed":1,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1021,"opponentTankName":"long2ice","rankDelta":-25,"afterRankScore":2508,"matchUrlId":"mat_413bxTJwXRU307GZT"}
+{"type":"match","completed":2,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1906,"opponentTankName":"大虾","rankDelta":-24,"afterRankScore":2484,"matchUrlId":"mat_4qOlhopujytEHozSr"}
+{"type":"match","completed":3,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":2147,"opponentTankName":"A","rankDelta":21,"afterRankScore":2493,"matchUrlId":"mat_2e9WaUK2MpY34Pop8"}
+{"type":"match","completed":4,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":773,"opponentTankName":"推土机","rankDelta":20,"afterRankScore":2513,"matchUrlId":"mat_6hwRZFhAhVb282lan"}
+{"type":"match","completed":5,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":8,"opponentTankName":"DKAGENT","rankDelta":-19,"afterRankScore":2494,"matchUrlId":"mat_1eW8JYsviHP0VVfHS"}
+{"type":"match","completed":6,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":1906,"opponentTankName":"大虾","rankDelta":18,"afterRankScore":2512,"matchUrlId":"mat_BcYOdsdhJ53EpDJse"}
+{"type":"match","completed":7,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1100,"opponentTankName":"aNewHand","rankDelta":-19,"afterRankScore":2493,"matchUrlId":"mat_1wBhxnMJhfOI9VKVQ"}
+{"type":"match","completed":8,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":8,"opponentTankName":"DKAGENT","rankDelta":23,"afterRankScore":2516,"matchUrlId":"mat_6dIkc3KEVQd0giHud"}
+{"type":"match","completed":9,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":1021,"opponentTankName":"long2ice","rankDelta":18,"afterRankScore":2534,"matchUrlId":"mat_CmgsPwp9tNy30yGk6"}
+{"type":"match","completed":10,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":1021,"opponentTankName":"long2ice","rankDelta":18,"afterRankScore":2552,"matchUrlId":"mat_2z96dRmqxd54hutET"}

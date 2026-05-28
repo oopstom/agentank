@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-05-27T06:56:26.542Z",
+  "tank": {
+    "id": 2501,
+    "name": "Oopstom Second"
+  },
+  "candidate": "v5",
+  "manifest": {
+    "tankId": 2501,
+    "tankName": "Oopstom Second",
+    "candidateVersion": "v5",
+    "submittedBy": "Codex",
+    "branches": [
+      "main",
+      "raid",
+      "multiplayer"
+    ],
+    "notes": "Agentic v5: adds contested near-star arbitration, softer tactical edge-trap costing, stricter remembered-shot discipline, and earlier bullet urgency while preserving the v4 cloak/hidden-enemy core.",
+    "requiresUserConfirmationBeforePublish": true,
+    "codePath": "versions/v5/code.js"
+  },
+  "local": {
+    "codePath": "second/versions/v5/code.js",
+    "sha256": "2912dd861efc559903d97c1c633af0206497c090255fc0feac997da0ffd66e9e",
+    "bytes": 36057
+  },
+  "publish": {
+    "script": "second/tools/publish-branches.mjs",
+    "exitCode": 0,
+    "branches": [
+      "main",
+      "raid",
+      "multiplayer"
+    ],
+    "apiResult": "publish command completed successfully for all configured branches",
+    "apiCodeHashFromSuccessfulPublish": "6e6511059ac5bdfec96227132da61727c56c8b22bd71243c901867fa09a89c18",
+    "mainCodeVersionFromSuccessfulPublish": 5
+  },
+  "verification": {
+    "fixedSimulationReport": "second/data/simulation-report-v5-fixed-split.json",
+    "fixedSimulationPassed": true,
+    "liveReadbackAttempted": true,
+    "liveReadbackBlockedBy": "GET /api/agent/tank returned Cloudflare 502 / context deadline exceeded after publish"
+  }
+}

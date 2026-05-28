@@ -1,0 +1,10 @@
+{"type":"match","completed":1,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":2183,"opponentTankName":"535","rankDelta":-16,"afterRankScore":2310,"matchUrlId":"mat_3XkLjRZNpE90ZHh0U"}
+{"type":"match","completed":2,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":773,"opponentTankName":"推土机","rankDelta":26,"afterRankScore":2360,"matchUrlId":"mat_8BC6iMDUf5G2WratD"}
+{"type":"match","completed":3,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":2075,"opponentTankName":">>>> 你到底行不行","rankDelta":20,"afterRankScore":2380,"matchUrlId":"mat_BIXGhoHFpJaEiMv9A"}
+{"type":"match","completed":4,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":1906,"opponentTankName":"大虾","rankDelta":18,"afterRankScore":2398,"matchUrlId":"mat_9Ljx2r8o3VIGeJosf"}
+{"type":"match","completed":5,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1519,"opponentTankName":"战狼一号","rankDelta":-24,"afterRankScore":2374,"matchUrlId":"mat_1Kitx3V5TNBD5zxAz"}
+{"type":"match","completed":6,"targetCount":10,"won":false,"resultReason":"timeout","opponentTankId":1905,"opponentTankName":"KAI","rankDelta":-16,"afterRankScore":2358,"matchUrlId":"mat_HnNx9O1vn375Ewpmu"}
+{"type":"match","completed":7,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":230,"opponentTankName":"XDB","rankDelta":-19,"afterRankScore":2339,"matchUrlId":"mat_DKRd6bYt9xj0mNhOX"}
+{"type":"match","completed":8,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1906,"opponentTankName":"大虾","rankDelta":-22,"afterRankScore":2317,"matchUrlId":"mat_8GWKFVNF4oPJaH7Nj"}
+{"type":"match","completed":9,"targetCount":10,"won":false,"resultReason":"star","opponentTankId":70,"opponentTankName":"🛡","rankDelta":-16,"afterRankScore":2301,"matchUrlId":"mat_BwRFbGxQ15pITPZ3I"}
+{"type":"match","completed":10,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":70,"opponentTankName":"🛡","rankDelta":25,"afterRankScore":2326,"matchUrlId":"mat_27ktAAIVXXA6pXGjI"}

@@ -1,0 +1,10 @@
+{"type":"match","completed":1,"targetCount":10,"won":false,"resultReason":"star","opponentTankId":1100,"opponentTankName":"aNewHand","rankDelta":-24,"afterRankScore":2520,"matchUrlId":"mat_ISnjUlTM6620pJjDO"}
+{"type":"match","completed":2,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1320,"opponentTankName":"小黑","rankDelta":-15,"afterRankScore":2505,"matchUrlId":"mat_BVdO9ztyuNYFsjaPq"}
+{"type":"match","completed":3,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":1394,"opponentTankName":"小强","rankDelta":24,"afterRankScore":2529,"matchUrlId":"mat_6WxmDLB0gIw4eryrI"}
+{"type":"match","completed":4,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1394,"opponentTankName":"小强","rankDelta":-20,"afterRankScore":2509,"matchUrlId":"mat_5W80x9a2xlfHdw4QA"}
+{"type":"match","completed":5,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":2212,"opponentTankName":"Hyper-Quantum Supert","rankDelta":-18,"afterRankScore":2491,"matchUrlId":"mat_3lwupbsdbB81E7ZZH"}
+{"type":"match","completed":6,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":883,"opponentTankName":"暴龙三号","rankDelta":18,"afterRankScore":2509,"matchUrlId":"mat_4TP3MB6u4ZJC1MODL"}
+{"type":"match","completed":7,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":773,"opponentTankName":"推土机","rankDelta":22,"afterRankScore":2505,"matchUrlId":"mat_JsSIwfnQhvyHUFbKU"}
+{"type":"match","completed":8,"targetCount":10,"won":false,"resultReason":"runTime","opponentTankId":847,"opponentTankName":"国模天花板","rankDelta":-16,"afterRankScore":2489,"matchUrlId":"mat_JAUWg3Fc6Xk7Nn4Cr"}
+{"type":"match","completed":9,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":883,"opponentTankName":"暴龙三号","rankDelta":-26,"afterRankScore":2463,"matchUrlId":"mat_FQiXQgXpo9WDBnGTo"}
+{"type":"match","completed":10,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":2000,"opponentTankName":"PENG","rankDelta":-18,"afterRankScore":2445,"matchUrlId":"mat_DsBVd9fRLib46AMII"}

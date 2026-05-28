@@ -1,0 +1,10 @@
+{"type":"match","completed":1,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":70,"opponentTankName":"🛡","rankDelta":25,"afterRankScore":2329,"matchUrlId":"mat_IJ1XVenCMMb85jZuf"}
+{"type":"match","completed":2,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":883,"opponentTankName":"暴龙三号","rankDelta":26,"afterRankScore":2355,"matchUrlId":"mat_A1cf7gDmnmS2TsagS"}
+{"type":"match","completed":3,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":34,"opponentTankName":"ikun","rankDelta":-15,"afterRankScore":2340,"matchUrlId":"mat_1QcGHdnIsy51AfZ2K"}
+{"type":"match","completed":4,"targetCount":10,"won":false,"resultReason":"star","opponentTankId":883,"opponentTankName":"暴龙三号","rankDelta":-16,"afterRankScore":2324,"matchUrlId":"mat_IcVX3YERLYzGc7IGQ"}
+{"type":"match","completed":5,"targetCount":10,"won":true,"resultReason":"crashed","opponentTankId":1242,"opponentTankName":"fucker","rankDelta":18,"afterRankScore":2342,"matchUrlId":"mat_8glzn6azti35z1VCY"}
+{"type":"match","completed":6,"targetCount":10,"won":true,"resultReason":"star","opponentTankId":1062,"opponentTankName":"berlin","rankDelta":18,"afterRankScore":2360,"matchUrlId":"mat_CfjsWcIW3JhC8J7Aq"}
+{"type":"match","completed":7,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1905,"opponentTankName":"KAI","rankDelta":-14,"afterRankScore":2346,"matchUrlId":"mat_3sJ2S269wRaHgMj68"}
+{"type":"match","completed":8,"targetCount":10,"won":false,"resultReason":"runTime","opponentTankId":230,"opponentTankName":"XDB","rankDelta":-17,"afterRankScore":2321,"matchUrlId":"mat_I1ExdMC6uUy6xP5Bv"}
+{"type":"match","completed":9,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":513,"opponentTankName":"Ethan","rankDelta":-20,"afterRankScore":2301,"matchUrlId":"mat_CjqVigEheXW0Y0jXa"}
+{"type":"match","completed":10,"targetCount":10,"won":false,"resultReason":"crashed","opponentTankId":1062,"opponentTankName":"berlin","rankDelta":-21,"afterRankScore":2280,"matchUrlId":"mat_C6Qu07zAwmGKTyNmk"}

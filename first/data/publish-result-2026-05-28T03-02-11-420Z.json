@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-28T03:02:11.418Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 23,
+    "codeHash": "565778a1aaae8c7e1259b4b99040a2d670782d531dc43913eadc6a099ce509d2",
+    "submittedBy": "Codex",
+    "rankScore": 1547,
+    "rankTier": "master",
+    "rankDivision": 3,
+    "rankPoints": 47,
+    "wins": 1037,
+    "losses": 1007,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-28T03:02:11.3998Z"
+  },
+  "version": {
+    "id": 56356,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 23,
+    "codeHash": "565778a1aaae8c7e1259b4b99040a2d670782d531dc43913eadc6a099ce509d2",
+    "notes": "v27: post-fire line escape and double pre-star lane fire",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-28T03:02:11.3998Z",
+    "codeLength": 39413
+  }
+}

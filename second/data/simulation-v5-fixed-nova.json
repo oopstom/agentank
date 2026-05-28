@@ -1,0 +1,65 @@
+{
+  "generatedAt": "2026-05-27T06:24:25.802Z",
+  "results": [
+    {
+      "opponentId": "nova-scout",
+      "mapId": "classic",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "star",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "arena",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-16",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-15",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-6",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    },
+    {
+      "opponentId": "nova-scout",
+      "mapId": "public-map-1",
+      "status": 200,
+      "ok": true,
+      "winner": "me",
+      "reason": "crashed",
+      "won": true,
+      "error": null
+    }
+  ]
+}

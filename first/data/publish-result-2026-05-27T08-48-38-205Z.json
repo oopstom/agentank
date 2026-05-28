@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T08:48:38.203Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 21,
+    "codeHash": "39b8c10e65ef7be3e00a842e2d516032fab5a965312029a2833e29a7c5f67665",
+    "submittedBy": "Codex",
+    "rankScore": 1949,
+    "rankTier": "champion",
+    "rankDivision": 1,
+    "rankPoints": 149,
+    "wins": 739,
+    "losses": 669,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T08:48:38.118964Z"
+  },
+  "version": {
+    "id": 54318,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 21,
+    "codeHash": "39b8c10e65ef7be3e00a842e2d516032fab5a965312029a2833e29a7c5f67665",
+    "notes": "v25 post-star grass ambush avoidance",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T08:48:38.118964Z",
+    "codeLength": 33013
+  }
+}

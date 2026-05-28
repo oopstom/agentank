@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-27T06:43:48.670Z",
+  "tank": {
+    "id": 2381,
+    "name": "oopstom first",
+    "codeVersion": 15,
+    "codeHash": "f9ca940f6f73f804ef74eea5dfe38167f760182cf0b64762baec1e420393cc17",
+    "submittedBy": "Codex",
+    "rankScore": 1438,
+    "rankTier": "diamond",
+    "rankDivision": 1,
+    "rankPoints": 38,
+    "wins": 538,
+    "losses": 492,
+    "draws": 0,
+    "skillType": "freeze",
+    "updatedAt": "2026-05-27T06:43:46.46413Z"
+  },
+  "version": {
+    "id": 53873,
+    "tankId": 2381,
+    "branch": "main",
+    "version": 15,
+    "codeHash": "f9ca940f6f73f804ef74eea5dfe38167f760182cf0b64762baec1e420393cc17",
+    "notes": "v19: add stuck star-path fallback to break turn loops without changing normal tactics",
+    "submittedBy": "Codex",
+    "createdAt": "2026-05-27T06:43:46.46413Z",
+    "codeLength": 15718
+  }
+}
